@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+from itertools import islice
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -45,8 +46,12 @@ class Tape:
     def audience(self, room):
         return NETWORK["rooms"][room][3]
 
-    def inbox(self, agent):
-        return [e for e in self.events if agent in self.audience(e["room"])]
+    def inbox(self, agent, *, limit=None):
+        """Return the latest visible messages in chronological order."""
+        newest_first = (e for e in reversed(self.events) if agent in self.audience(e["room"]))
+        messages = list(islice(newest_first, limit))
+        messages.reverse()
+        return messages
 
     def add(self, room, agent, parent, title, text, source):
         number = len(self.events) + 1
