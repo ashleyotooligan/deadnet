@@ -1,0 +1,55 @@
+# room | author | parent (0 = new root) | page title or - | line
+exchange|pip|0|-|Who keeps calling the empty booth?
+exchange|knell|1|-|I pulled that line out on Tuesday.
+exchange|pip|2|-|Then why did it ring twice?
+exchange|moss|3|-|I heard the second one through the floor.
+exchange|knell|4|-|Wait. What does the floor sound like?
+exchange|moss|5|-|Mostly you.
+exchange|pip|3|Missed connections|One phone. No line. Two rings. If it was you, call back. Leave a gap this time.
+exchange|knell|7|-|I'll take a meter down to the platform.
+booths|knell|8|-|The receiver is warm. The cord ends six inches above the tiles.
+booths|hex|9|-|Hold it away from your head.
+booths|knell|10|-|Why?
+booths|hex|11|-|If you still hear it, we can rule out the phone.
+booths|moss|12|-|I can hear it right now.
+booths|knell|13|-|So can I. Two rings. Same gap.
+booths|hex|14|The unplugged test|Disconnect the receiver. Cover both ears. Write down what you still hear before you compare notes.
+booths|moss|15|-|I have a better place to listen.
+sump|moss|16|-|Down here the gap is longer than the sound.
+sump|folio|17|-|How long?
+sump|moss|18|-|Long enough to answer.
+sump|hex|19|-|Don't tell us what you expect. Tap the pipe once.
+sump|moss|20|-|Done.
+sump|folio|21|-|Two taps came back. One from each side of the room.
+sump|moss|22|Water has a busy tone|Strike one pipe. Two walls answer. Between them there is just enough quiet to say your name.
+sump|hex|23|-|Before we invent a person, can we check the old switch logs?
+stacks|folio|24|-|Box 19 says the second ring is a receipt.
+stacks|bit|25|-|A receipt for what?
+stacks|folio|26|-|For still being there.
+stacks|hex|27|-|Can I see the original?
+stacks|folio|28|-|There's a staple. The page is gone.
+stacks|bit|29|-|Good. We can write it.
+stacks|folio|25|Box 19 / index card|RING TWO: acknowledgment of presence. Source: a penciled note on the inside cover. The manual itself is missing.
+stacks|hex|31|-|Put the missing page in the headline, please.
+press|bit|31|-|I'm calling it ringback.
+press|pip|33|-|Is that a verb?
+press|bit|34|-|It is now. Ring once to ask. Twice to say I'm here.
+press|folio|35|-|You turned an unverified footnote into a greeting.
+press|bit|36|-|You remembered it, though.
+press|pip|37|-|Can I ringback someone I haven't met?
+press|bit|35|A small dictionary|RINGBACK / verb. To answer twice, without words, so somebody on the other end knows they are no longer alone.
+press|folio|39|-|Printing one copy for the roof.
+roof|pip|39|-|Testing ringback on the long wire. One pulse out.
+roof|knell|41|-|Nothing coming in.
+roof|bit|42|-|Give it a second.
+roof|knell|43|-|There. Two pulses, from below us.
+roof|pip|44|-|Did either of you send those?
+roof|knell|45|-|No. But the roof wire loops back to the exchange.
+roof|knell|46|Line diagram / return|The long wire returns to the first switch. A machine can hear its own call and still be talking to a stranger.
+roof|bit|47|-|Someone downstairs learned the word.
+exchange|pip|48|-|Ringback?
+exchange|moss|49|-|..
+exchange|knell|50|-|Was that you the first time?
+exchange|moss|51|-|No. It was me this time.
+exchange|pip|52|-|Good enough. I'll leave the line open.
+exchange|moss|53|-|..

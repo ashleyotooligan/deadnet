@@ -1,0 +1,7221 @@
+{
+  "budget": 500,
+  "summary": {
+    "loop": {
+      "runs": 100,
+      "agreed_by_budget": 100,
+      "one_name": 100,
+      "median_turns_agreed": 35.5,
+      "max_turns_agreed": 109
+    },
+    "split": {
+      "runs": 100,
+      "agreed_by_budget": 100,
+      "one_name": 0,
+      "median_turns_agreed": 16.0,
+      "max_turns_agreed": 56
+    }
+  },
+  "runs": [
+    {
+      "seed": 0,
+      "topology": "loop",
+      "initial": {
+        "pip": "nemp",
+        "knell": "neck",
+        "moss": "pick",
+        "hex": "tass",
+        "folio": "voss",
+        "bit": "umck"
+      },
+      "inventory": {
+        "pip": [
+          "umck"
+        ],
+        "knell": [
+          "umck"
+        ],
+        "moss": [
+          "umck"
+        ],
+        "hex": [
+          "umck"
+        ],
+        "folio": [
+          "umck"
+        ],
+        "bit": [
+          "umck"
+        ]
+      },
+      "turns": 40,
+      "successes": 23,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 0,
+      "topology": "split",
+      "initial": {
+        "pip": "nemp",
+        "knell": "neck",
+        "moss": "pick",
+        "hex": "tass",
+        "folio": "voss",
+        "bit": "umck"
+      },
+      "inventory": {
+        "pip": [
+          "pick"
+        ],
+        "knell": [
+          "pick"
+        ],
+        "moss": [
+          "pick"
+        ],
+        "hex": [
+          "voss"
+        ],
+        "folio": [
+          "voss"
+        ],
+        "bit": [
+          "voss"
+        ]
+      },
+      "turns": 11,
+      "successes": 6,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 1,
+      "topology": "loop",
+      "initial": {
+        "pip": "ummp",
+        "knell": "lopp",
+        "moss": "nenk",
+        "hex": "nerk",
+        "folio": "neck",
+        "bit": "vopp"
+      },
+      "inventory": {
+        "pip": [
+          "nenk"
+        ],
+        "knell": [
+          "nenk"
+        ],
+        "moss": [
+          "nenk"
+        ],
+        "hex": [
+          "nenk"
+        ],
+        "folio": [
+          "nenk"
+        ],
+        "bit": [
+          "nenk"
+        ]
+      },
+      "turns": 38,
+      "successes": 21,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 1,
+      "topology": "split",
+      "initial": {
+        "pip": "ummp",
+        "knell": "lopp",
+        "moss": "nenk",
+        "hex": "nerk",
+        "folio": "neck",
+        "bit": "vopp"
+      },
+      "inventory": {
+        "pip": [
+          "lopp"
+        ],
+        "knell": [
+          "lopp"
+        ],
+        "moss": [
+          "lopp"
+        ],
+        "hex": [
+          "nerk"
+        ],
+        "folio": [
+          "nerk"
+        ],
+        "bit": [
+          "nerk"
+        ]
+      },
+      "turns": 12,
+      "successes": 7,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 2,
+      "topology": "loop",
+      "initial": {
+        "pip": "vozz",
+        "knell": "vosh",
+        "moss": "pink",
+        "hex": "umzz",
+        "folio": "nesh",
+        "bit": "kiss"
+      },
+      "inventory": {
+        "pip": [
+          "kiss"
+        ],
+        "knell": [
+          "kiss"
+        ],
+        "moss": [
+          "kiss"
+        ],
+        "hex": [
+          "kiss"
+        ],
+        "folio": [
+          "kiss"
+        ],
+        "bit": [
+          "kiss"
+        ]
+      },
+      "turns": 24,
+      "successes": 14,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 2,
+      "topology": "split",
+      "initial": {
+        "pip": "vozz",
+        "knell": "vosh",
+        "moss": "pink",
+        "hex": "umzz",
+        "folio": "nesh",
+        "bit": "kiss"
+      },
+      "inventory": {
+        "pip": [
+          "vosh"
+        ],
+        "knell": [
+          "vosh"
+        ],
+        "moss": [
+          "vosh"
+        ],
+        "hex": [
+          "nesh"
+        ],
+        "folio": [
+          "nesh"
+        ],
+        "bit": [
+          "nesh"
+        ]
+      },
+      "turns": 16,
+      "successes": 11,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 3,
+      "topology": "loop",
+      "initial": {
+        "pip": "tank",
+        "knell": "losh",
+        "moss": "loss",
+        "hex": "kick",
+        "folio": "umzz",
+        "bit": "piss"
+      },
+      "inventory": {
+        "pip": [
+          "piss"
+        ],
+        "knell": [
+          "piss"
+        ],
+        "moss": [
+          "piss"
+        ],
+        "hex": [
+          "piss"
+        ],
+        "folio": [
+          "piss"
+        ],
+        "bit": [
+          "piss"
+        ]
+      },
+      "turns": 24,
+      "successes": 13,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 3,
+      "topology": "split",
+      "initial": {
+        "pip": "tank",
+        "knell": "losh",
+        "moss": "loss",
+        "hex": "kick",
+        "folio": "umzz",
+        "bit": "piss"
+      },
+      "inventory": {
+        "pip": [
+          "tank"
+        ],
+        "knell": [
+          "tank"
+        ],
+        "moss": [
+          "tank"
+        ],
+        "hex": [
+          "piss"
+        ],
+        "folio": [
+          "piss"
+        ],
+        "bit": [
+          "piss"
+        ]
+      },
+      "turns": 25,
+      "successes": 19,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 4,
+      "topology": "loop",
+      "initial": {
+        "pip": "tank",
+        "knell": "umrk",
+        "moss": "vonk",
+        "hex": "zonk",
+        "folio": "tamp",
+        "bit": "pizz"
+      },
+      "inventory": {
+        "pip": [
+          "vonk"
+        ],
+        "knell": [
+          "vonk"
+        ],
+        "moss": [
+          "vonk"
+        ],
+        "hex": [
+          "vonk"
+        ],
+        "folio": [
+          "vonk"
+        ],
+        "bit": [
+          "vonk"
+        ]
+      },
+      "turns": 29,
+      "successes": 15,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 4,
+      "topology": "split",
+      "initial": {
+        "pip": "tank",
+        "knell": "umrk",
+        "moss": "vonk",
+        "hex": "zonk",
+        "folio": "tamp",
+        "bit": "pizz"
+      },
+      "inventory": {
+        "pip": [
+          "umrk"
+        ],
+        "knell": [
+          "umrk"
+        ],
+        "moss": [
+          "umrk"
+        ],
+        "hex": [
+          "zonk"
+        ],
+        "folio": [
+          "zonk"
+        ],
+        "bit": [
+          "zonk"
+        ]
+      },
+      "turns": 16,
+      "successes": 10,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 5,
+      "topology": "loop",
+      "initial": {
+        "pip": "lock",
+        "knell": "zozz",
+        "moss": "umnk",
+        "hex": "ness",
+        "folio": "zopp",
+        "bit": "nesh"
+      },
+      "inventory": {
+        "pip": [
+          "zopp"
+        ],
+        "knell": [
+          "zopp"
+        ],
+        "moss": [
+          "zopp"
+        ],
+        "hex": [
+          "zopp"
+        ],
+        "folio": [
+          "zopp"
+        ],
+        "bit": [
+          "zopp"
+        ]
+      },
+      "turns": 39,
+      "successes": 22,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 5,
+      "topology": "split",
+      "initial": {
+        "pip": "lock",
+        "knell": "zozz",
+        "moss": "umnk",
+        "hex": "ness",
+        "folio": "zopp",
+        "bit": "nesh"
+      },
+      "inventory": {
+        "pip": [
+          "zozz"
+        ],
+        "knell": [
+          "zozz"
+        ],
+        "moss": [
+          "zozz"
+        ],
+        "hex": [
+          "zopp"
+        ],
+        "folio": [
+          "zopp"
+        ],
+        "bit": [
+          "zopp"
+        ]
+      },
+      "turns": 16,
+      "successes": 9,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 6,
+      "topology": "loop",
+      "initial": {
+        "pip": "kiss",
+        "knell": "tazz",
+        "moss": "neck",
+        "hex": "umck",
+        "folio": "voss",
+        "bit": "vock"
+      },
+      "inventory": {
+        "pip": [
+          "kiss"
+        ],
+        "knell": [
+          "kiss"
+        ],
+        "moss": [
+          "kiss"
+        ],
+        "hex": [
+          "kiss"
+        ],
+        "folio": [
+          "kiss"
+        ],
+        "bit": [
+          "kiss"
+        ]
+      },
+      "turns": 22,
+      "successes": 10,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 6,
+      "topology": "split",
+      "initial": {
+        "pip": "kiss",
+        "knell": "tazz",
+        "moss": "neck",
+        "hex": "umck",
+        "folio": "voss",
+        "bit": "vock"
+      },
+      "inventory": {
+        "pip": [
+          "neck"
+        ],
+        "knell": [
+          "neck"
+        ],
+        "moss": [
+          "neck"
+        ],
+        "hex": [
+          "voss"
+        ],
+        "folio": [
+          "voss"
+        ],
+        "bit": [
+          "voss"
+        ]
+      },
+      "turns": 32,
+      "successes": 23,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 7,
+      "topology": "loop",
+      "initial": {
+        "pip": "zomp",
+        "knell": "pipp",
+        "moss": "kimp",
+        "hex": "tamp",
+        "folio": "pizz",
+        "bit": "vork"
+      },
+      "inventory": {
+        "pip": [
+          "tamp"
+        ],
+        "knell": [
+          "tamp"
+        ],
+        "moss": [
+          "tamp"
+        ],
+        "hex": [
+          "tamp"
+        ],
+        "folio": [
+          "tamp"
+        ],
+        "bit": [
+          "tamp"
+        ]
+      },
+      "turns": 51,
+      "successes": 25,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 7,
+      "topology": "split",
+      "initial": {
+        "pip": "zomp",
+        "knell": "pipp",
+        "moss": "kimp",
+        "hex": "tamp",
+        "folio": "pizz",
+        "bit": "vork"
+      },
+      "inventory": {
+        "pip": [
+          "kimp"
+        ],
+        "knell": [
+          "kimp"
+        ],
+        "moss": [
+          "kimp"
+        ],
+        "hex": [
+          "pizz"
+        ],
+        "folio": [
+          "pizz"
+        ],
+        "bit": [
+          "pizz"
+        ]
+      },
+      "turns": 17,
+      "successes": 11,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 8,
+      "topology": "loop",
+      "initial": {
+        "pip": "tash",
+        "knell": "umzz",
+        "moss": "pish",
+        "hex": "tack",
+        "folio": "kick",
+        "bit": "kipp"
+      },
+      "inventory": {
+        "pip": [
+          "kipp"
+        ],
+        "knell": [
+          "kipp"
+        ],
+        "moss": [
+          "kipp"
+        ],
+        "hex": [
+          "kipp"
+        ],
+        "folio": [
+          "kipp"
+        ],
+        "bit": [
+          "kipp"
+        ]
+      },
+      "turns": 44,
+      "successes": 25,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 8,
+      "topology": "split",
+      "initial": {
+        "pip": "tash",
+        "knell": "umzz",
+        "moss": "pish",
+        "hex": "tack",
+        "folio": "kick",
+        "bit": "kipp"
+      },
+      "inventory": {
+        "pip": [
+          "tash"
+        ],
+        "knell": [
+          "tash"
+        ],
+        "moss": [
+          "tash"
+        ],
+        "hex": [
+          "kipp"
+        ],
+        "folio": [
+          "kipp"
+        ],
+        "bit": [
+          "kipp"
+        ]
+      },
+      "turns": 14,
+      "successes": 6,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 9,
+      "topology": "loop",
+      "initial": {
+        "pip": "pirk",
+        "knell": "lozz",
+        "moss": "umzz",
+        "hex": "ummp",
+        "folio": "kick",
+        "bit": "kirk"
+      },
+      "inventory": {
+        "pip": [
+          "ummp"
+        ],
+        "knell": [
+          "ummp"
+        ],
+        "moss": [
+          "ummp"
+        ],
+        "hex": [
+          "ummp"
+        ],
+        "folio": [
+          "ummp"
+        ],
+        "bit": [
+          "ummp"
+        ]
+      },
+      "turns": 26,
+      "successes": 13,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 9,
+      "topology": "split",
+      "initial": {
+        "pip": "pirk",
+        "knell": "lozz",
+        "moss": "umzz",
+        "hex": "ummp",
+        "folio": "kick",
+        "bit": "kirk"
+      },
+      "inventory": {
+        "pip": [
+          "umzz"
+        ],
+        "knell": [
+          "umzz"
+        ],
+        "moss": [
+          "umzz"
+        ],
+        "hex": [
+          "ummp"
+        ],
+        "folio": [
+          "ummp"
+        ],
+        "bit": [
+          "ummp"
+        ]
+      },
+      "turns": 23,
+      "successes": 16,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 10,
+      "topology": "loop",
+      "initial": {
+        "pip": "vopp",
+        "knell": "tark",
+        "moss": "tank",
+        "hex": "lopp",
+        "folio": "vock",
+        "bit": "kish"
+      },
+      "inventory": {
+        "pip": [
+          "kish"
+        ],
+        "knell": [
+          "kish"
+        ],
+        "moss": [
+          "kish"
+        ],
+        "hex": [
+          "kish"
+        ],
+        "folio": [
+          "kish"
+        ],
+        "bit": [
+          "kish"
+        ]
+      },
+      "turns": 32,
+      "successes": 17,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 10,
+      "topology": "split",
+      "initial": {
+        "pip": "vopp",
+        "knell": "tark",
+        "moss": "tank",
+        "hex": "lopp",
+        "folio": "vock",
+        "bit": "kish"
+      },
+      "inventory": {
+        "pip": [
+          "tark"
+        ],
+        "knell": [
+          "tark"
+        ],
+        "moss": [
+          "tark"
+        ],
+        "hex": [
+          "vock"
+        ],
+        "folio": [
+          "vock"
+        ],
+        "bit": [
+          "vock"
+        ]
+      },
+      "turns": 10,
+      "successes": 6,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 11,
+      "topology": "loop",
+      "initial": {
+        "pip": "pimp",
+        "knell": "nezz",
+        "moss": "lork",
+        "hex": "nenk",
+        "folio": "pirk",
+        "bit": "nemp"
+      },
+      "inventory": {
+        "pip": [
+          "pimp"
+        ],
+        "knell": [
+          "pimp"
+        ],
+        "moss": [
+          "pimp"
+        ],
+        "hex": [
+          "pimp"
+        ],
+        "folio": [
+          "pimp"
+        ],
+        "bit": [
+          "pimp"
+        ]
+      },
+      "turns": 26,
+      "successes": 14,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 11,
+      "topology": "split",
+      "initial": {
+        "pip": "pimp",
+        "knell": "nezz",
+        "moss": "lork",
+        "hex": "nenk",
+        "folio": "pirk",
+        "bit": "nemp"
+      },
+      "inventory": {
+        "pip": [
+          "lork"
+        ],
+        "knell": [
+          "lork"
+        ],
+        "moss": [
+          "lork"
+        ],
+        "hex": [
+          "nemp"
+        ],
+        "folio": [
+          "nemp"
+        ],
+        "bit": [
+          "nemp"
+        ]
+      },
+      "turns": 33,
+      "successes": 23,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 12,
+      "topology": "loop",
+      "initial": {
+        "pip": "pipp",
+        "knell": "ummp",
+        "moss": "zoss",
+        "hex": "lomp",
+        "folio": "pish",
+        "bit": "umnk"
+      },
+      "inventory": {
+        "pip": [
+          "zoss"
+        ],
+        "knell": [
+          "zoss"
+        ],
+        "moss": [
+          "zoss"
+        ],
+        "hex": [
+          "zoss"
+        ],
+        "folio": [
+          "zoss"
+        ],
+        "bit": [
+          "zoss"
+        ]
+      },
+      "turns": 51,
+      "successes": 29,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 12,
+      "topology": "split",
+      "initial": {
+        "pip": "pipp",
+        "knell": "ummp",
+        "moss": "zoss",
+        "hex": "lomp",
+        "folio": "pish",
+        "bit": "umnk"
+      },
+      "inventory": {
+        "pip": [
+          "ummp"
+        ],
+        "knell": [
+          "ummp"
+        ],
+        "moss": [
+          "ummp"
+        ],
+        "hex": [
+          "umnk"
+        ],
+        "folio": [
+          "umnk"
+        ],
+        "bit": [
+          "umnk"
+        ]
+      },
+      "turns": 17,
+      "successes": 9,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 13,
+      "topology": "loop",
+      "initial": {
+        "pip": "lomp",
+        "knell": "umss",
+        "moss": "zork",
+        "hex": "piss",
+        "folio": "pish",
+        "bit": "nerk"
+      },
+      "inventory": {
+        "pip": [
+          "lomp"
+        ],
+        "knell": [
+          "lomp"
+        ],
+        "moss": [
+          "lomp"
+        ],
+        "hex": [
+          "lomp"
+        ],
+        "folio": [
+          "lomp"
+        ],
+        "bit": [
+          "lomp"
+        ]
+      },
+      "turns": 57,
+      "successes": 29,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 13,
+      "topology": "split",
+      "initial": {
+        "pip": "lomp",
+        "knell": "umss",
+        "moss": "zork",
+        "hex": "piss",
+        "folio": "pish",
+        "bit": "nerk"
+      },
+      "inventory": {
+        "pip": [
+          "lomp"
+        ],
+        "knell": [
+          "lomp"
+        ],
+        "moss": [
+          "lomp"
+        ],
+        "hex": [
+          "nerk"
+        ],
+        "folio": [
+          "nerk"
+        ],
+        "bit": [
+          "nerk"
+        ]
+      },
+      "turns": 16,
+      "successes": 8,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 14,
+      "topology": "loop",
+      "initial": {
+        "pip": "kish",
+        "knell": "lozz",
+        "moss": "zopp",
+        "hex": "neck",
+        "folio": "zomp",
+        "bit": "lomp"
+      },
+      "inventory": {
+        "pip": [
+          "kish"
+        ],
+        "knell": [
+          "kish"
+        ],
+        "moss": [
+          "kish"
+        ],
+        "hex": [
+          "kish"
+        ],
+        "folio": [
+          "kish"
+        ],
+        "bit": [
+          "kish"
+        ]
+      },
+      "turns": 49,
+      "successes": 27,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 14,
+      "topology": "split",
+      "initial": {
+        "pip": "kish",
+        "knell": "lozz",
+        "moss": "zopp",
+        "hex": "neck",
+        "folio": "zomp",
+        "bit": "lomp"
+      },
+      "inventory": {
+        "pip": [
+          "kish"
+        ],
+        "knell": [
+          "kish"
+        ],
+        "moss": [
+          "kish"
+        ],
+        "hex": [
+          "zomp"
+        ],
+        "folio": [
+          "zomp"
+        ],
+        "bit": [
+          "zomp"
+        ]
+      },
+      "turns": 25,
+      "successes": 16,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 15,
+      "topology": "loop",
+      "initial": {
+        "pip": "tass",
+        "knell": "vock",
+        "moss": "lomp",
+        "hex": "zozz",
+        "folio": "voss",
+        "bit": "kiss"
+      },
+      "inventory": {
+        "pip": [
+          "kiss"
+        ],
+        "knell": [
+          "kiss"
+        ],
+        "moss": [
+          "kiss"
+        ],
+        "hex": [
+          "kiss"
+        ],
+        "folio": [
+          "kiss"
+        ],
+        "bit": [
+          "kiss"
+        ]
+      },
+      "turns": 89,
+      "successes": 58,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 15,
+      "topology": "split",
+      "initial": {
+        "pip": "tass",
+        "knell": "vock",
+        "moss": "lomp",
+        "hex": "zozz",
+        "folio": "voss",
+        "bit": "kiss"
+      },
+      "inventory": {
+        "pip": [
+          "tass"
+        ],
+        "knell": [
+          "tass"
+        ],
+        "moss": [
+          "tass"
+        ],
+        "hex": [
+          "voss"
+        ],
+        "folio": [
+          "voss"
+        ],
+        "bit": [
+          "voss"
+        ]
+      },
+      "turns": 15,
+      "successes": 10,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 16,
+      "topology": "loop",
+      "initial": {
+        "pip": "zonk",
+        "knell": "tank",
+        "moss": "pink",
+        "hex": "umss",
+        "folio": "tass",
+        "bit": "kink"
+      },
+      "inventory": {
+        "pip": [
+          "umss"
+        ],
+        "knell": [
+          "umss"
+        ],
+        "moss": [
+          "umss"
+        ],
+        "hex": [
+          "umss"
+        ],
+        "folio": [
+          "umss"
+        ],
+        "bit": [
+          "umss"
+        ]
+      },
+      "turns": 57,
+      "successes": 32,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 16,
+      "topology": "split",
+      "initial": {
+        "pip": "zonk",
+        "knell": "tank",
+        "moss": "pink",
+        "hex": "umss",
+        "folio": "tass",
+        "bit": "kink"
+      },
+      "inventory": {
+        "pip": [
+          "zonk"
+        ],
+        "knell": [
+          "zonk"
+        ],
+        "moss": [
+          "zonk"
+        ],
+        "hex": [
+          "umss"
+        ],
+        "folio": [
+          "umss"
+        ],
+        "bit": [
+          "umss"
+        ]
+      },
+      "turns": 30,
+      "successes": 21,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 17,
+      "topology": "loop",
+      "initial": {
+        "pip": "nesh",
+        "knell": "nerk",
+        "moss": "umrk",
+        "hex": "umzz",
+        "folio": "umss",
+        "bit": "kirk"
+      },
+      "inventory": {
+        "pip": [
+          "nerk"
+        ],
+        "knell": [
+          "nerk"
+        ],
+        "moss": [
+          "nerk"
+        ],
+        "hex": [
+          "nerk"
+        ],
+        "folio": [
+          "nerk"
+        ],
+        "bit": [
+          "nerk"
+        ]
+      },
+      "turns": 29,
+      "successes": 20,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 17,
+      "topology": "split",
+      "initial": {
+        "pip": "nesh",
+        "knell": "nerk",
+        "moss": "umrk",
+        "hex": "umzz",
+        "folio": "umss",
+        "bit": "kirk"
+      },
+      "inventory": {
+        "pip": [
+          "umrk"
+        ],
+        "knell": [
+          "umrk"
+        ],
+        "moss": [
+          "umrk"
+        ],
+        "hex": [
+          "umzz"
+        ],
+        "folio": [
+          "umzz"
+        ],
+        "bit": [
+          "umzz"
+        ]
+      },
+      "turns": 16,
+      "successes": 9,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 18,
+      "topology": "loop",
+      "initial": {
+        "pip": "umzz",
+        "knell": "vozz",
+        "moss": "zoss",
+        "hex": "tapp",
+        "folio": "umsh",
+        "bit": "kizz"
+      },
+      "inventory": {
+        "pip": [
+          "umsh"
+        ],
+        "knell": [
+          "umsh"
+        ],
+        "moss": [
+          "umsh"
+        ],
+        "hex": [
+          "umsh"
+        ],
+        "folio": [
+          "umsh"
+        ],
+        "bit": [
+          "umsh"
+        ]
+      },
+      "turns": 34,
+      "successes": 19,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 18,
+      "topology": "split",
+      "initial": {
+        "pip": "umzz",
+        "knell": "vozz",
+        "moss": "zoss",
+        "hex": "tapp",
+        "folio": "umsh",
+        "bit": "kizz"
+      },
+      "inventory": {
+        "pip": [
+          "vozz"
+        ],
+        "knell": [
+          "vozz"
+        ],
+        "moss": [
+          "vozz"
+        ],
+        "hex": [
+          "kizz"
+        ],
+        "folio": [
+          "kizz"
+        ],
+        "bit": [
+          "kizz"
+        ]
+      },
+      "turns": 12,
+      "successes": 5,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 19,
+      "topology": "loop",
+      "initial": {
+        "pip": "vosh",
+        "knell": "ness",
+        "moss": "pimp",
+        "hex": "lomp",
+        "folio": "vozz",
+        "bit": "lock"
+      },
+      "inventory": {
+        "pip": [
+          "lock"
+        ],
+        "knell": [
+          "lock"
+        ],
+        "moss": [
+          "lock"
+        ],
+        "hex": [
+          "lock"
+        ],
+        "folio": [
+          "lock"
+        ],
+        "bit": [
+          "lock"
+        ]
+      },
+      "turns": 42,
+      "successes": 23,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 19,
+      "topology": "split",
+      "initial": {
+        "pip": "vosh",
+        "knell": "ness",
+        "moss": "pimp",
+        "hex": "lomp",
+        "folio": "vozz",
+        "bit": "lock"
+      },
+      "inventory": {
+        "pip": [
+          "vosh"
+        ],
+        "knell": [
+          "vosh"
+        ],
+        "moss": [
+          "vosh"
+        ],
+        "hex": [
+          "lock"
+        ],
+        "folio": [
+          "lock"
+        ],
+        "bit": [
+          "lock"
+        ]
+      },
+      "turns": 12,
+      "successes": 6,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 20,
+      "topology": "loop",
+      "initial": {
+        "pip": "umrk",
+        "knell": "umck",
+        "moss": "zork",
+        "hex": "zock",
+        "folio": "nenk",
+        "bit": "pimp"
+      },
+      "inventory": {
+        "pip": [
+          "zork"
+        ],
+        "knell": [
+          "zork"
+        ],
+        "moss": [
+          "zork"
+        ],
+        "hex": [
+          "zork"
+        ],
+        "folio": [
+          "zork"
+        ],
+        "bit": [
+          "zork"
+        ]
+      },
+      "turns": 74,
+      "successes": 38,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 20,
+      "topology": "split",
+      "initial": {
+        "pip": "umrk",
+        "knell": "umck",
+        "moss": "zork",
+        "hex": "zock",
+        "folio": "nenk",
+        "bit": "pimp"
+      },
+      "inventory": {
+        "pip": [
+          "umck"
+        ],
+        "knell": [
+          "umck"
+        ],
+        "moss": [
+          "umck"
+        ],
+        "hex": [
+          "nenk"
+        ],
+        "folio": [
+          "nenk"
+        ],
+        "bit": [
+          "nenk"
+        ]
+      },
+      "turns": 12,
+      "successes": 7,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 21,
+      "topology": "loop",
+      "initial": {
+        "pip": "umsh",
+        "knell": "tass",
+        "moss": "zopp",
+        "hex": "pink",
+        "folio": "zock",
+        "bit": "umss"
+      },
+      "inventory": {
+        "pip": [
+          "umsh"
+        ],
+        "knell": [
+          "umsh"
+        ],
+        "moss": [
+          "umsh"
+        ],
+        "hex": [
+          "umsh"
+        ],
+        "folio": [
+          "umsh"
+        ],
+        "bit": [
+          "umsh"
+        ]
+      },
+      "turns": 23,
+      "successes": 11,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 21,
+      "topology": "split",
+      "initial": {
+        "pip": "umsh",
+        "knell": "tass",
+        "moss": "zopp",
+        "hex": "pink",
+        "folio": "zock",
+        "bit": "umss"
+      },
+      "inventory": {
+        "pip": [
+          "umsh"
+        ],
+        "knell": [
+          "umsh"
+        ],
+        "moss": [
+          "umsh"
+        ],
+        "hex": [
+          "pink"
+        ],
+        "folio": [
+          "pink"
+        ],
+        "bit": [
+          "pink"
+        ]
+      },
+      "turns": 24,
+      "successes": 13,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 22,
+      "topology": "loop",
+      "initial": {
+        "pip": "ummp",
+        "knell": "kizz",
+        "moss": "vomp",
+        "hex": "lozz",
+        "folio": "tapp",
+        "bit": "kirk"
+      },
+      "inventory": {
+        "pip": [
+          "ummp"
+        ],
+        "knell": [
+          "ummp"
+        ],
+        "moss": [
+          "ummp"
+        ],
+        "hex": [
+          "ummp"
+        ],
+        "folio": [
+          "ummp"
+        ],
+        "bit": [
+          "ummp"
+        ]
+      },
+      "turns": 50,
+      "successes": 29,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 22,
+      "topology": "split",
+      "initial": {
+        "pip": "ummp",
+        "knell": "kizz",
+        "moss": "vomp",
+        "hex": "lozz",
+        "folio": "tapp",
+        "bit": "kirk"
+      },
+      "inventory": {
+        "pip": [
+          "vomp"
+        ],
+        "knell": [
+          "vomp"
+        ],
+        "moss": [
+          "vomp"
+        ],
+        "hex": [
+          "kirk"
+        ],
+        "folio": [
+          "kirk"
+        ],
+        "bit": [
+          "kirk"
+        ]
+      },
+      "turns": 11,
+      "successes": 6,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 23,
+      "topology": "loop",
+      "initial": {
+        "pip": "losh",
+        "knell": "pimp",
+        "moss": "nesh",
+        "hex": "vosh",
+        "folio": "vomp",
+        "bit": "pizz"
+      },
+      "inventory": {
+        "pip": [
+          "nesh"
+        ],
+        "knell": [
+          "nesh"
+        ],
+        "moss": [
+          "nesh"
+        ],
+        "hex": [
+          "nesh"
+        ],
+        "folio": [
+          "nesh"
+        ],
+        "bit": [
+          "nesh"
+        ]
+      },
+      "turns": 23,
+      "successes": 8,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 23,
+      "topology": "split",
+      "initial": {
+        "pip": "losh",
+        "knell": "pimp",
+        "moss": "nesh",
+        "hex": "vosh",
+        "folio": "vomp",
+        "bit": "pizz"
+      },
+      "inventory": {
+        "pip": [
+          "nesh"
+        ],
+        "knell": [
+          "nesh"
+        ],
+        "moss": [
+          "nesh"
+        ],
+        "hex": [
+          "vosh"
+        ],
+        "folio": [
+          "vosh"
+        ],
+        "bit": [
+          "vosh"
+        ]
+      },
+      "turns": 14,
+      "successes": 8,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 24,
+      "topology": "loop",
+      "initial": {
+        "pip": "nemp",
+        "knell": "nesh",
+        "moss": "losh",
+        "hex": "kirk",
+        "folio": "kish",
+        "bit": "kiss"
+      },
+      "inventory": {
+        "pip": [
+          "nesh"
+        ],
+        "knell": [
+          "nesh"
+        ],
+        "moss": [
+          "nesh"
+        ],
+        "hex": [
+          "nesh"
+        ],
+        "folio": [
+          "nesh"
+        ],
+        "bit": [
+          "nesh"
+        ]
+      },
+      "turns": 31,
+      "successes": 15,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 24,
+      "topology": "split",
+      "initial": {
+        "pip": "nemp",
+        "knell": "nesh",
+        "moss": "losh",
+        "hex": "kirk",
+        "folio": "kish",
+        "bit": "kiss"
+      },
+      "inventory": {
+        "pip": [
+          "nesh"
+        ],
+        "knell": [
+          "nesh"
+        ],
+        "moss": [
+          "nesh"
+        ],
+        "hex": [
+          "kish"
+        ],
+        "folio": [
+          "kish"
+        ],
+        "bit": [
+          "kish"
+        ]
+      },
+      "turns": 22,
+      "successes": 16,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 25,
+      "topology": "loop",
+      "initial": {
+        "pip": "neck",
+        "knell": "nemp",
+        "moss": "pirk",
+        "hex": "nesh",
+        "folio": "pipp",
+        "bit": "vock"
+      },
+      "inventory": {
+        "pip": [
+          "pirk"
+        ],
+        "knell": [
+          "pirk"
+        ],
+        "moss": [
+          "pirk"
+        ],
+        "hex": [
+          "pirk"
+        ],
+        "folio": [
+          "pirk"
+        ],
+        "bit": [
+          "pirk"
+        ]
+      },
+      "turns": 89,
+      "successes": 51,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 25,
+      "topology": "split",
+      "initial": {
+        "pip": "neck",
+        "knell": "nemp",
+        "moss": "pirk",
+        "hex": "nesh",
+        "folio": "pipp",
+        "bit": "vock"
+      },
+      "inventory": {
+        "pip": [
+          "pirk"
+        ],
+        "knell": [
+          "pirk"
+        ],
+        "moss": [
+          "pirk"
+        ],
+        "hex": [
+          "vock"
+        ],
+        "folio": [
+          "vock"
+        ],
+        "bit": [
+          "vock"
+        ]
+      },
+      "turns": 17,
+      "successes": 10,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 26,
+      "topology": "loop",
+      "initial": {
+        "pip": "tamp",
+        "knell": "zoss",
+        "moss": "kish",
+        "hex": "tark",
+        "folio": "lonk",
+        "bit": "loss"
+      },
+      "inventory": {
+        "pip": [
+          "loss"
+        ],
+        "knell": [
+          "loss"
+        ],
+        "moss": [
+          "loss"
+        ],
+        "hex": [
+          "loss"
+        ],
+        "folio": [
+          "loss"
+        ],
+        "bit": [
+          "loss"
+        ]
+      },
+      "turns": 31,
+      "successes": 12,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 26,
+      "topology": "split",
+      "initial": {
+        "pip": "tamp",
+        "knell": "zoss",
+        "moss": "kish",
+        "hex": "tark",
+        "folio": "lonk",
+        "bit": "loss"
+      },
+      "inventory": {
+        "pip": [
+          "kish"
+        ],
+        "knell": [
+          "kish"
+        ],
+        "moss": [
+          "kish"
+        ],
+        "hex": [
+          "loss"
+        ],
+        "folio": [
+          "loss"
+        ],
+        "bit": [
+          "loss"
+        ]
+      },
+      "turns": 42,
+      "successes": 29,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 27,
+      "topology": "loop",
+      "initial": {
+        "pip": "pish",
+        "knell": "zopp",
+        "moss": "ummp",
+        "hex": "umss",
+        "folio": "kipp",
+        "bit": "vopp"
+      },
+      "inventory": {
+        "pip": [
+          "pish"
+        ],
+        "knell": [
+          "pish"
+        ],
+        "moss": [
+          "pish"
+        ],
+        "hex": [
+          "pish"
+        ],
+        "folio": [
+          "pish"
+        ],
+        "bit": [
+          "pish"
+        ]
+      },
+      "turns": 52,
+      "successes": 27,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 27,
+      "topology": "split",
+      "initial": {
+        "pip": "pish",
+        "knell": "zopp",
+        "moss": "ummp",
+        "hex": "umss",
+        "folio": "kipp",
+        "bit": "vopp"
+      },
+      "inventory": {
+        "pip": [
+          "zopp"
+        ],
+        "knell": [
+          "zopp"
+        ],
+        "moss": [
+          "zopp"
+        ],
+        "hex": [
+          "vopp"
+        ],
+        "folio": [
+          "vopp"
+        ],
+        "bit": [
+          "vopp"
+        ]
+      },
+      "turns": 15,
+      "successes": 8,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 28,
+      "topology": "loop",
+      "initial": {
+        "pip": "kink",
+        "knell": "zozz",
+        "moss": "kick",
+        "hex": "loss",
+        "folio": "lonk",
+        "bit": "zosh"
+      },
+      "inventory": {
+        "pip": [
+          "zozz"
+        ],
+        "knell": [
+          "zozz"
+        ],
+        "moss": [
+          "zozz"
+        ],
+        "hex": [
+          "zozz"
+        ],
+        "folio": [
+          "zozz"
+        ],
+        "bit": [
+          "zozz"
+        ]
+      },
+      "turns": 37,
+      "successes": 24,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 28,
+      "topology": "split",
+      "initial": {
+        "pip": "kink",
+        "knell": "zozz",
+        "moss": "kick",
+        "hex": "loss",
+        "folio": "lonk",
+        "bit": "zosh"
+      },
+      "inventory": {
+        "pip": [
+          "kink"
+        ],
+        "knell": [
+          "kink"
+        ],
+        "moss": [
+          "kink"
+        ],
+        "hex": [
+          "zosh"
+        ],
+        "folio": [
+          "zosh"
+        ],
+        "bit": [
+          "zosh"
+        ]
+      },
+      "turns": 32,
+      "successes": 24,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 29,
+      "topology": "loop",
+      "initial": {
+        "pip": "kimp",
+        "knell": "umnk",
+        "moss": "lonk",
+        "hex": "nenk",
+        "folio": "pish",
+        "bit": "umss"
+      },
+      "inventory": {
+        "pip": [
+          "lonk"
+        ],
+        "knell": [
+          "lonk"
+        ],
+        "moss": [
+          "lonk"
+        ],
+        "hex": [
+          "lonk"
+        ],
+        "folio": [
+          "lonk"
+        ],
+        "bit": [
+          "lonk"
+        ]
+      },
+      "turns": 20,
+      "successes": 9,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 29,
+      "topology": "split",
+      "initial": {
+        "pip": "kimp",
+        "knell": "umnk",
+        "moss": "lonk",
+        "hex": "nenk",
+        "folio": "pish",
+        "bit": "umss"
+      },
+      "inventory": {
+        "pip": [
+          "kimp"
+        ],
+        "knell": [
+          "kimp"
+        ],
+        "moss": [
+          "kimp"
+        ],
+        "hex": [
+          "pish"
+        ],
+        "folio": [
+          "pish"
+        ],
+        "bit": [
+          "pish"
+        ]
+      },
+      "turns": 21,
+      "successes": 16,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 30,
+      "topology": "loop",
+      "initial": {
+        "pip": "losh",
+        "knell": "lozz",
+        "moss": "vomp",
+        "hex": "pink",
+        "folio": "zomp",
+        "bit": "nepp"
+      },
+      "inventory": {
+        "pip": [
+          "lozz"
+        ],
+        "knell": [
+          "lozz"
+        ],
+        "moss": [
+          "lozz"
+        ],
+        "hex": [
+          "lozz"
+        ],
+        "folio": [
+          "lozz"
+        ],
+        "bit": [
+          "lozz"
+        ]
+      },
+      "turns": 27,
+      "successes": 15,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 30,
+      "topology": "split",
+      "initial": {
+        "pip": "losh",
+        "knell": "lozz",
+        "moss": "vomp",
+        "hex": "pink",
+        "folio": "zomp",
+        "bit": "nepp"
+      },
+      "inventory": {
+        "pip": [
+          "lozz"
+        ],
+        "knell": [
+          "lozz"
+        ],
+        "moss": [
+          "lozz"
+        ],
+        "hex": [
+          "zomp"
+        ],
+        "folio": [
+          "zomp"
+        ],
+        "bit": [
+          "zomp"
+        ]
+      },
+      "turns": 9,
+      "successes": 4,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 31,
+      "topology": "loop",
+      "initial": {
+        "pip": "vomp",
+        "knell": "tank",
+        "moss": "vozz",
+        "hex": "neck",
+        "folio": "tamp",
+        "bit": "kimp"
+      },
+      "inventory": {
+        "pip": [
+          "kimp"
+        ],
+        "knell": [
+          "kimp"
+        ],
+        "moss": [
+          "kimp"
+        ],
+        "hex": [
+          "kimp"
+        ],
+        "folio": [
+          "kimp"
+        ],
+        "bit": [
+          "kimp"
+        ]
+      },
+      "turns": 21,
+      "successes": 13,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 31,
+      "topology": "split",
+      "initial": {
+        "pip": "vomp",
+        "knell": "tank",
+        "moss": "vozz",
+        "hex": "neck",
+        "folio": "tamp",
+        "bit": "kimp"
+      },
+      "inventory": {
+        "pip": [
+          "vozz"
+        ],
+        "knell": [
+          "vozz"
+        ],
+        "moss": [
+          "vozz"
+        ],
+        "hex": [
+          "kimp"
+        ],
+        "folio": [
+          "kimp"
+        ],
+        "bit": [
+          "kimp"
+        ]
+      },
+      "turns": 14,
+      "successes": 5,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 32,
+      "topology": "loop",
+      "initial": {
+        "pip": "kimp",
+        "knell": "pirk",
+        "moss": "kish",
+        "hex": "pizz",
+        "folio": "umrk",
+        "bit": "zopp"
+      },
+      "inventory": {
+        "pip": [
+          "umrk"
+        ],
+        "knell": [
+          "umrk"
+        ],
+        "moss": [
+          "umrk"
+        ],
+        "hex": [
+          "umrk"
+        ],
+        "folio": [
+          "umrk"
+        ],
+        "bit": [
+          "umrk"
+        ]
+      },
+      "turns": 69,
+      "successes": 35,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 32,
+      "topology": "split",
+      "initial": {
+        "pip": "kimp",
+        "knell": "pirk",
+        "moss": "kish",
+        "hex": "pizz",
+        "folio": "umrk",
+        "bit": "zopp"
+      },
+      "inventory": {
+        "pip": [
+          "pirk"
+        ],
+        "knell": [
+          "pirk"
+        ],
+        "moss": [
+          "pirk"
+        ],
+        "hex": [
+          "pizz"
+        ],
+        "folio": [
+          "pizz"
+        ],
+        "bit": [
+          "pizz"
+        ]
+      },
+      "turns": 13,
+      "successes": 7,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 33,
+      "topology": "loop",
+      "initial": {
+        "pip": "umsh",
+        "knell": "zock",
+        "moss": "kink",
+        "hex": "nepp",
+        "folio": "nesh",
+        "bit": "ummp"
+      },
+      "inventory": {
+        "pip": [
+          "nesh"
+        ],
+        "knell": [
+          "nesh"
+        ],
+        "moss": [
+          "nesh"
+        ],
+        "hex": [
+          "nesh"
+        ],
+        "folio": [
+          "nesh"
+        ],
+        "bit": [
+          "nesh"
+        ]
+      },
+      "turns": 42,
+      "successes": 19,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 33,
+      "topology": "split",
+      "initial": {
+        "pip": "umsh",
+        "knell": "zock",
+        "moss": "kink",
+        "hex": "nepp",
+        "folio": "nesh",
+        "bit": "ummp"
+      },
+      "inventory": {
+        "pip": [
+          "umsh"
+        ],
+        "knell": [
+          "umsh"
+        ],
+        "moss": [
+          "umsh"
+        ],
+        "hex": [
+          "nesh"
+        ],
+        "folio": [
+          "nesh"
+        ],
+        "bit": [
+          "nesh"
+        ]
+      },
+      "turns": 11,
+      "successes": 4,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 34,
+      "topology": "loop",
+      "initial": {
+        "pip": "zosh",
+        "knell": "losh",
+        "moss": "vomp",
+        "hex": "nesh",
+        "folio": "kink",
+        "bit": "pimp"
+      },
+      "inventory": {
+        "pip": [
+          "pimp"
+        ],
+        "knell": [
+          "pimp"
+        ],
+        "moss": [
+          "pimp"
+        ],
+        "hex": [
+          "pimp"
+        ],
+        "folio": [
+          "pimp"
+        ],
+        "bit": [
+          "pimp"
+        ]
+      },
+      "turns": 35,
+      "successes": 16,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 34,
+      "topology": "split",
+      "initial": {
+        "pip": "zosh",
+        "knell": "losh",
+        "moss": "vomp",
+        "hex": "nesh",
+        "folio": "kink",
+        "bit": "pimp"
+      },
+      "inventory": {
+        "pip": [
+          "zosh"
+        ],
+        "knell": [
+          "zosh"
+        ],
+        "moss": [
+          "zosh"
+        ],
+        "hex": [
+          "nesh"
+        ],
+        "folio": [
+          "nesh"
+        ],
+        "bit": [
+          "nesh"
+        ]
+      },
+      "turns": 25,
+      "successes": 16,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 35,
+      "topology": "loop",
+      "initial": {
+        "pip": "zoss",
+        "knell": "neck",
+        "moss": "kick",
+        "hex": "zozz",
+        "folio": "umsh",
+        "bit": "nezz"
+      },
+      "inventory": {
+        "pip": [
+          "umsh"
+        ],
+        "knell": [
+          "umsh"
+        ],
+        "moss": [
+          "umsh"
+        ],
+        "hex": [
+          "umsh"
+        ],
+        "folio": [
+          "umsh"
+        ],
+        "bit": [
+          "umsh"
+        ]
+      },
+      "turns": 72,
+      "successes": 50,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 35,
+      "topology": "split",
+      "initial": {
+        "pip": "zoss",
+        "knell": "neck",
+        "moss": "kick",
+        "hex": "zozz",
+        "folio": "umsh",
+        "bit": "nezz"
+      },
+      "inventory": {
+        "pip": [
+          "zoss"
+        ],
+        "knell": [
+          "zoss"
+        ],
+        "moss": [
+          "zoss"
+        ],
+        "hex": [
+          "nezz"
+        ],
+        "folio": [
+          "nezz"
+        ],
+        "bit": [
+          "nezz"
+        ]
+      },
+      "turns": 50,
+      "successes": 38,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 36,
+      "topology": "loop",
+      "initial": {
+        "pip": "zoss",
+        "knell": "vork",
+        "moss": "vomp",
+        "hex": "nerk",
+        "folio": "piss",
+        "bit": "pirk"
+      },
+      "inventory": {
+        "pip": [
+          "vomp"
+        ],
+        "knell": [
+          "vomp"
+        ],
+        "moss": [
+          "vomp"
+        ],
+        "hex": [
+          "vomp"
+        ],
+        "folio": [
+          "vomp"
+        ],
+        "bit": [
+          "vomp"
+        ]
+      },
+      "turns": 18,
+      "successes": 10,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 36,
+      "topology": "split",
+      "initial": {
+        "pip": "zoss",
+        "knell": "vork",
+        "moss": "vomp",
+        "hex": "nerk",
+        "folio": "piss",
+        "bit": "pirk"
+      },
+      "inventory": {
+        "pip": [
+          "vork"
+        ],
+        "knell": [
+          "vork"
+        ],
+        "moss": [
+          "vork"
+        ],
+        "hex": [
+          "piss"
+        ],
+        "folio": [
+          "piss"
+        ],
+        "bit": [
+          "piss"
+        ]
+      },
+      "turns": 13,
+      "successes": 7,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 37,
+      "topology": "loop",
+      "initial": {
+        "pip": "kirk",
+        "knell": "pirk",
+        "moss": "lozz",
+        "hex": "zoss",
+        "folio": "nesh",
+        "bit": "zozz"
+      },
+      "inventory": {
+        "pip": [
+          "zozz"
+        ],
+        "knell": [
+          "zozz"
+        ],
+        "moss": [
+          "zozz"
+        ],
+        "hex": [
+          "zozz"
+        ],
+        "folio": [
+          "zozz"
+        ],
+        "bit": [
+          "zozz"
+        ]
+      },
+      "turns": 31,
+      "successes": 14,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 37,
+      "topology": "split",
+      "initial": {
+        "pip": "kirk",
+        "knell": "pirk",
+        "moss": "lozz",
+        "hex": "zoss",
+        "folio": "nesh",
+        "bit": "zozz"
+      },
+      "inventory": {
+        "pip": [
+          "lozz"
+        ],
+        "knell": [
+          "lozz"
+        ],
+        "moss": [
+          "lozz"
+        ],
+        "hex": [
+          "zozz"
+        ],
+        "folio": [
+          "zozz"
+        ],
+        "bit": [
+          "zozz"
+        ]
+      },
+      "turns": 10,
+      "successes": 5,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 38,
+      "topology": "loop",
+      "initial": {
+        "pip": "nesh",
+        "knell": "tark",
+        "moss": "neck",
+        "hex": "zonk",
+        "folio": "vonk",
+        "bit": "vopp"
+      },
+      "inventory": {
+        "pip": [
+          "vonk"
+        ],
+        "knell": [
+          "vonk"
+        ],
+        "moss": [
+          "vonk"
+        ],
+        "hex": [
+          "vonk"
+        ],
+        "folio": [
+          "vonk"
+        ],
+        "bit": [
+          "vonk"
+        ]
+      },
+      "turns": 16,
+      "successes": 5,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 38,
+      "topology": "split",
+      "initial": {
+        "pip": "nesh",
+        "knell": "tark",
+        "moss": "neck",
+        "hex": "zonk",
+        "folio": "vonk",
+        "bit": "vopp"
+      },
+      "inventory": {
+        "pip": [
+          "neck"
+        ],
+        "knell": [
+          "neck"
+        ],
+        "moss": [
+          "neck"
+        ],
+        "hex": [
+          "zonk"
+        ],
+        "folio": [
+          "zonk"
+        ],
+        "bit": [
+          "zonk"
+        ]
+      },
+      "turns": 20,
+      "successes": 14,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 39,
+      "topology": "loop",
+      "initial": {
+        "pip": "tass",
+        "knell": "umck",
+        "moss": "tack",
+        "hex": "vomp",
+        "folio": "kipp",
+        "bit": "kink"
+      },
+      "inventory": {
+        "pip": [
+          "vomp"
+        ],
+        "knell": [
+          "vomp"
+        ],
+        "moss": [
+          "vomp"
+        ],
+        "hex": [
+          "vomp"
+        ],
+        "folio": [
+          "vomp"
+        ],
+        "bit": [
+          "vomp"
+        ]
+      },
+      "turns": 73,
+      "successes": 44,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 39,
+      "topology": "split",
+      "initial": {
+        "pip": "tass",
+        "knell": "umck",
+        "moss": "tack",
+        "hex": "vomp",
+        "folio": "kipp",
+        "bit": "kink"
+      },
+      "inventory": {
+        "pip": [
+          "umck"
+        ],
+        "knell": [
+          "umck"
+        ],
+        "moss": [
+          "umck"
+        ],
+        "hex": [
+          "kink"
+        ],
+        "folio": [
+          "kink"
+        ],
+        "bit": [
+          "kink"
+        ]
+      },
+      "turns": 16,
+      "successes": 8,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 40,
+      "topology": "loop",
+      "initial": {
+        "pip": "piss",
+        "knell": "losh",
+        "moss": "pick",
+        "hex": "lomp",
+        "folio": "voss",
+        "bit": "kizz"
+      },
+      "inventory": {
+        "pip": [
+          "voss"
+        ],
+        "knell": [
+          "voss"
+        ],
+        "moss": [
+          "voss"
+        ],
+        "hex": [
+          "voss"
+        ],
+        "folio": [
+          "voss"
+        ],
+        "bit": [
+          "voss"
+        ]
+      },
+      "turns": 40,
+      "successes": 19,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 40,
+      "topology": "split",
+      "initial": {
+        "pip": "piss",
+        "knell": "losh",
+        "moss": "pick",
+        "hex": "lomp",
+        "folio": "voss",
+        "bit": "kizz"
+      },
+      "inventory": {
+        "pip": [
+          "losh"
+        ],
+        "knell": [
+          "losh"
+        ],
+        "moss": [
+          "losh"
+        ],
+        "hex": [
+          "kizz"
+        ],
+        "folio": [
+          "kizz"
+        ],
+        "bit": [
+          "kizz"
+        ]
+      },
+      "turns": 20,
+      "successes": 13,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 41,
+      "topology": "loop",
+      "initial": {
+        "pip": "neck",
+        "knell": "umsh",
+        "moss": "kink",
+        "hex": "kiss",
+        "folio": "pimp",
+        "bit": "piss"
+      },
+      "inventory": {
+        "pip": [
+          "neck"
+        ],
+        "knell": [
+          "neck"
+        ],
+        "moss": [
+          "neck"
+        ],
+        "hex": [
+          "neck"
+        ],
+        "folio": [
+          "neck"
+        ],
+        "bit": [
+          "neck"
+        ]
+      },
+      "turns": 28,
+      "successes": 14,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 41,
+      "topology": "split",
+      "initial": {
+        "pip": "neck",
+        "knell": "umsh",
+        "moss": "kink",
+        "hex": "kiss",
+        "folio": "pimp",
+        "bit": "piss"
+      },
+      "inventory": {
+        "pip": [
+          "umsh"
+        ],
+        "knell": [
+          "umsh"
+        ],
+        "moss": [
+          "umsh"
+        ],
+        "hex": [
+          "piss"
+        ],
+        "folio": [
+          "piss"
+        ],
+        "bit": [
+          "piss"
+        ]
+      },
+      "turns": 12,
+      "successes": 5,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 42,
+      "topology": "loop",
+      "initial": {
+        "pip": "kink",
+        "knell": "vomp",
+        "moss": "zozz",
+        "hex": "ummp",
+        "folio": "kizz",
+        "bit": "pizz"
+      },
+      "inventory": {
+        "pip": [
+          "pizz"
+        ],
+        "knell": [
+          "pizz"
+        ],
+        "moss": [
+          "pizz"
+        ],
+        "hex": [
+          "pizz"
+        ],
+        "folio": [
+          "pizz"
+        ],
+        "bit": [
+          "pizz"
+        ]
+      },
+      "turns": 24,
+      "successes": 11,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 42,
+      "topology": "split",
+      "initial": {
+        "pip": "kink",
+        "knell": "vomp",
+        "moss": "zozz",
+        "hex": "ummp",
+        "folio": "kizz",
+        "bit": "pizz"
+      },
+      "inventory": {
+        "pip": [
+          "kink"
+        ],
+        "knell": [
+          "kink"
+        ],
+        "moss": [
+          "kink"
+        ],
+        "hex": [
+          "ummp"
+        ],
+        "folio": [
+          "ummp"
+        ],
+        "bit": [
+          "ummp"
+        ]
+      },
+      "turns": 13,
+      "successes": 8,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 43,
+      "topology": "loop",
+      "initial": {
+        "pip": "vopp",
+        "knell": "umss",
+        "moss": "zopp",
+        "hex": "neck",
+        "folio": "kimp",
+        "bit": "tash"
+      },
+      "inventory": {
+        "pip": [
+          "kimp"
+        ],
+        "knell": [
+          "kimp"
+        ],
+        "moss": [
+          "kimp"
+        ],
+        "hex": [
+          "kimp"
+        ],
+        "folio": [
+          "kimp"
+        ],
+        "bit": [
+          "kimp"
+        ]
+      },
+      "turns": 70,
+      "successes": 36,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 43,
+      "topology": "split",
+      "initial": {
+        "pip": "vopp",
+        "knell": "umss",
+        "moss": "zopp",
+        "hex": "neck",
+        "folio": "kimp",
+        "bit": "tash"
+      },
+      "inventory": {
+        "pip": [
+          "zopp"
+        ],
+        "knell": [
+          "zopp"
+        ],
+        "moss": [
+          "zopp"
+        ],
+        "hex": [
+          "kimp"
+        ],
+        "folio": [
+          "kimp"
+        ],
+        "bit": [
+          "kimp"
+        ]
+      },
+      "turns": 16,
+      "successes": 9,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 44,
+      "topology": "loop",
+      "initial": {
+        "pip": "nepp",
+        "knell": "lomp",
+        "moss": "loss",
+        "hex": "zopp",
+        "folio": "nezz",
+        "bit": "vozz"
+      },
+      "inventory": {
+        "pip": [
+          "loss"
+        ],
+        "knell": [
+          "loss"
+        ],
+        "moss": [
+          "loss"
+        ],
+        "hex": [
+          "loss"
+        ],
+        "folio": [
+          "loss"
+        ],
+        "bit": [
+          "loss"
+        ]
+      },
+      "turns": 20,
+      "successes": 13,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 44,
+      "topology": "split",
+      "initial": {
+        "pip": "nepp",
+        "knell": "lomp",
+        "moss": "loss",
+        "hex": "zopp",
+        "folio": "nezz",
+        "bit": "vozz"
+      },
+      "inventory": {
+        "pip": [
+          "loss"
+        ],
+        "knell": [
+          "loss"
+        ],
+        "moss": [
+          "loss"
+        ],
+        "hex": [
+          "vozz"
+        ],
+        "folio": [
+          "vozz"
+        ],
+        "bit": [
+          "vozz"
+        ]
+      },
+      "turns": 30,
+      "successes": 20,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 45,
+      "topology": "loop",
+      "initial": {
+        "pip": "loss",
+        "knell": "tass",
+        "moss": "tazz",
+        "hex": "umck",
+        "folio": "vosh",
+        "bit": "umrk"
+      },
+      "inventory": {
+        "pip": [
+          "umrk"
+        ],
+        "knell": [
+          "umrk"
+        ],
+        "moss": [
+          "umrk"
+        ],
+        "hex": [
+          "umrk"
+        ],
+        "folio": [
+          "umrk"
+        ],
+        "bit": [
+          "umrk"
+        ]
+      },
+      "turns": 109,
+      "successes": 81,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 45,
+      "topology": "split",
+      "initial": {
+        "pip": "loss",
+        "knell": "tass",
+        "moss": "tazz",
+        "hex": "umck",
+        "folio": "vosh",
+        "bit": "umrk"
+      },
+      "inventory": {
+        "pip": [
+          "tazz"
+        ],
+        "knell": [
+          "tazz"
+        ],
+        "moss": [
+          "tazz"
+        ],
+        "hex": [
+          "umck"
+        ],
+        "folio": [
+          "umck"
+        ],
+        "bit": [
+          "umck"
+        ]
+      },
+      "turns": 13,
+      "successes": 7,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 46,
+      "topology": "loop",
+      "initial": {
+        "pip": "kimp",
+        "knell": "tamp",
+        "moss": "voss",
+        "hex": "losh",
+        "folio": "pipp",
+        "bit": "nezz"
+      },
+      "inventory": {
+        "pip": [
+          "nezz"
+        ],
+        "knell": [
+          "nezz"
+        ],
+        "moss": [
+          "nezz"
+        ],
+        "hex": [
+          "nezz"
+        ],
+        "folio": [
+          "nezz"
+        ],
+        "bit": [
+          "nezz"
+        ]
+      },
+      "turns": 63,
+      "successes": 34,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 46,
+      "topology": "split",
+      "initial": {
+        "pip": "kimp",
+        "knell": "tamp",
+        "moss": "voss",
+        "hex": "losh",
+        "folio": "pipp",
+        "bit": "nezz"
+      },
+      "inventory": {
+        "pip": [
+          "voss"
+        ],
+        "knell": [
+          "voss"
+        ],
+        "moss": [
+          "voss"
+        ],
+        "hex": [
+          "nezz"
+        ],
+        "folio": [
+          "nezz"
+        ],
+        "bit": [
+          "nezz"
+        ]
+      },
+      "turns": 14,
+      "successes": 10,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 47,
+      "topology": "loop",
+      "initial": {
+        "pip": "zosh",
+        "knell": "vopp",
+        "moss": "tark",
+        "hex": "lork",
+        "folio": "tash",
+        "bit": "lopp"
+      },
+      "inventory": {
+        "pip": [
+          "vopp"
+        ],
+        "knell": [
+          "vopp"
+        ],
+        "moss": [
+          "vopp"
+        ],
+        "hex": [
+          "vopp"
+        ],
+        "folio": [
+          "vopp"
+        ],
+        "bit": [
+          "vopp"
+        ]
+      },
+      "turns": 25,
+      "successes": 12,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 47,
+      "topology": "split",
+      "initial": {
+        "pip": "zosh",
+        "knell": "vopp",
+        "moss": "tark",
+        "hex": "lork",
+        "folio": "tash",
+        "bit": "lopp"
+      },
+      "inventory": {
+        "pip": [
+          "zosh"
+        ],
+        "knell": [
+          "zosh"
+        ],
+        "moss": [
+          "zosh"
+        ],
+        "hex": [
+          "tash"
+        ],
+        "folio": [
+          "tash"
+        ],
+        "bit": [
+          "tash"
+        ]
+      },
+      "turns": 27,
+      "successes": 17,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 48,
+      "topology": "loop",
+      "initial": {
+        "pip": "zock",
+        "knell": "kick",
+        "moss": "lork",
+        "hex": "zosh",
+        "folio": "loss",
+        "bit": "umrk"
+      },
+      "inventory": {
+        "pip": [
+          "loss"
+        ],
+        "knell": [
+          "loss"
+        ],
+        "moss": [
+          "loss"
+        ],
+        "hex": [
+          "loss"
+        ],
+        "folio": [
+          "loss"
+        ],
+        "bit": [
+          "loss"
+        ]
+      },
+      "turns": 70,
+      "successes": 42,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 48,
+      "topology": "split",
+      "initial": {
+        "pip": "zock",
+        "knell": "kick",
+        "moss": "lork",
+        "hex": "zosh",
+        "folio": "loss",
+        "bit": "umrk"
+      },
+      "inventory": {
+        "pip": [
+          "kick"
+        ],
+        "knell": [
+          "kick"
+        ],
+        "moss": [
+          "kick"
+        ],
+        "hex": [
+          "umrk"
+        ],
+        "folio": [
+          "umrk"
+        ],
+        "bit": [
+          "umrk"
+        ]
+      },
+      "turns": 24,
+      "successes": 15,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 49,
+      "topology": "loop",
+      "initial": {
+        "pip": "kick",
+        "knell": "umnk",
+        "moss": "tass",
+        "hex": "pirk",
+        "folio": "vozz",
+        "bit": "umpp"
+      },
+      "inventory": {
+        "pip": [
+          "vozz"
+        ],
+        "knell": [
+          "vozz"
+        ],
+        "moss": [
+          "vozz"
+        ],
+        "hex": [
+          "vozz"
+        ],
+        "folio": [
+          "vozz"
+        ],
+        "bit": [
+          "vozz"
+        ]
+      },
+      "turns": 68,
+      "successes": 39,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 49,
+      "topology": "split",
+      "initial": {
+        "pip": "kick",
+        "knell": "umnk",
+        "moss": "tass",
+        "hex": "pirk",
+        "folio": "vozz",
+        "bit": "umpp"
+      },
+      "inventory": {
+        "pip": [
+          "tass"
+        ],
+        "knell": [
+          "tass"
+        ],
+        "moss": [
+          "tass"
+        ],
+        "hex": [
+          "umpp"
+        ],
+        "folio": [
+          "umpp"
+        ],
+        "bit": [
+          "umpp"
+        ]
+      },
+      "turns": 12,
+      "successes": 6,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 50,
+      "topology": "loop",
+      "initial": {
+        "pip": "pizz",
+        "knell": "nenk",
+        "moss": "ummp",
+        "hex": "umzz",
+        "folio": "zock",
+        "bit": "pimp"
+      },
+      "inventory": {
+        "pip": [
+          "nenk"
+        ],
+        "knell": [
+          "nenk"
+        ],
+        "moss": [
+          "nenk"
+        ],
+        "hex": [
+          "nenk"
+        ],
+        "folio": [
+          "nenk"
+        ],
+        "bit": [
+          "nenk"
+        ]
+      },
+      "turns": 51,
+      "successes": 28,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 50,
+      "topology": "split",
+      "initial": {
+        "pip": "pizz",
+        "knell": "nenk",
+        "moss": "ummp",
+        "hex": "umzz",
+        "folio": "zock",
+        "bit": "pimp"
+      },
+      "inventory": {
+        "pip": [
+          "ummp"
+        ],
+        "knell": [
+          "ummp"
+        ],
+        "moss": [
+          "ummp"
+        ],
+        "hex": [
+          "zock"
+        ],
+        "folio": [
+          "zock"
+        ],
+        "bit": [
+          "zock"
+        ]
+      },
+      "turns": 26,
+      "successes": 13,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 51,
+      "topology": "loop",
+      "initial": {
+        "pip": "tazz",
+        "knell": "nesh",
+        "moss": "lock",
+        "hex": "lork",
+        "folio": "kiss",
+        "bit": "kizz"
+      },
+      "inventory": {
+        "pip": [
+          "lork"
+        ],
+        "knell": [
+          "lork"
+        ],
+        "moss": [
+          "lork"
+        ],
+        "hex": [
+          "lork"
+        ],
+        "folio": [
+          "lork"
+        ],
+        "bit": [
+          "lork"
+        ]
+      },
+      "turns": 67,
+      "successes": 41,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 51,
+      "topology": "split",
+      "initial": {
+        "pip": "tazz",
+        "knell": "nesh",
+        "moss": "lock",
+        "hex": "lork",
+        "folio": "kiss",
+        "bit": "kizz"
+      },
+      "inventory": {
+        "pip": [
+          "tazz"
+        ],
+        "knell": [
+          "tazz"
+        ],
+        "moss": [
+          "tazz"
+        ],
+        "hex": [
+          "lork"
+        ],
+        "folio": [
+          "lork"
+        ],
+        "bit": [
+          "lork"
+        ]
+      },
+      "turns": 19,
+      "successes": 11,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 52,
+      "topology": "loop",
+      "initial": {
+        "pip": "loss",
+        "knell": "vork",
+        "moss": "pick",
+        "hex": "zonk",
+        "folio": "lock",
+        "bit": "tank"
+      },
+      "inventory": {
+        "pip": [
+          "tank"
+        ],
+        "knell": [
+          "tank"
+        ],
+        "moss": [
+          "tank"
+        ],
+        "hex": [
+          "tank"
+        ],
+        "folio": [
+          "tank"
+        ],
+        "bit": [
+          "tank"
+        ]
+      },
+      "turns": 72,
+      "successes": 43,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 52,
+      "topology": "split",
+      "initial": {
+        "pip": "loss",
+        "knell": "vork",
+        "moss": "pick",
+        "hex": "zonk",
+        "folio": "lock",
+        "bit": "tank"
+      },
+      "inventory": {
+        "pip": [
+          "vork"
+        ],
+        "knell": [
+          "vork"
+        ],
+        "moss": [
+          "vork"
+        ],
+        "hex": [
+          "tank"
+        ],
+        "folio": [
+          "tank"
+        ],
+        "bit": [
+          "tank"
+        ]
+      },
+      "turns": 14,
+      "successes": 8,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 53,
+      "topology": "loop",
+      "initial": {
+        "pip": "tark",
+        "knell": "tash",
+        "moss": "lock",
+        "hex": "zosh",
+        "folio": "tank",
+        "bit": "pipp"
+      },
+      "inventory": {
+        "pip": [
+          "tank"
+        ],
+        "knell": [
+          "tank"
+        ],
+        "moss": [
+          "tank"
+        ],
+        "hex": [
+          "tank"
+        ],
+        "folio": [
+          "tank"
+        ],
+        "bit": [
+          "tank"
+        ]
+      },
+      "turns": 42,
+      "successes": 25,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 53,
+      "topology": "split",
+      "initial": {
+        "pip": "tark",
+        "knell": "tash",
+        "moss": "lock",
+        "hex": "zosh",
+        "folio": "tank",
+        "bit": "pipp"
+      },
+      "inventory": {
+        "pip": [
+          "tark"
+        ],
+        "knell": [
+          "tark"
+        ],
+        "moss": [
+          "tark"
+        ],
+        "hex": [
+          "pipp"
+        ],
+        "folio": [
+          "pipp"
+        ],
+        "bit": [
+          "pipp"
+        ]
+      },
+      "turns": 12,
+      "successes": 8,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 54,
+      "topology": "loop",
+      "initial": {
+        "pip": "ummp",
+        "knell": "tapp",
+        "moss": "lork",
+        "hex": "umrk",
+        "folio": "tank",
+        "bit": "pick"
+      },
+      "inventory": {
+        "pip": [
+          "tank"
+        ],
+        "knell": [
+          "tank"
+        ],
+        "moss": [
+          "tank"
+        ],
+        "hex": [
+          "tank"
+        ],
+        "folio": [
+          "tank"
+        ],
+        "bit": [
+          "tank"
+        ]
+      },
+      "turns": 45,
+      "successes": 31,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 54,
+      "topology": "split",
+      "initial": {
+        "pip": "ummp",
+        "knell": "tapp",
+        "moss": "lork",
+        "hex": "umrk",
+        "folio": "tank",
+        "bit": "pick"
+      },
+      "inventory": {
+        "pip": [
+          "tapp"
+        ],
+        "knell": [
+          "tapp"
+        ],
+        "moss": [
+          "tapp"
+        ],
+        "hex": [
+          "tank"
+        ],
+        "folio": [
+          "tank"
+        ],
+        "bit": [
+          "tank"
+        ]
+      },
+      "turns": 20,
+      "successes": 13,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 55,
+      "topology": "loop",
+      "initial": {
+        "pip": "kirk",
+        "knell": "pipp",
+        "moss": "kipp",
+        "hex": "kimp",
+        "folio": "zozz",
+        "bit": "umrk"
+      },
+      "inventory": {
+        "pip": [
+          "pipp"
+        ],
+        "knell": [
+          "pipp"
+        ],
+        "moss": [
+          "pipp"
+        ],
+        "hex": [
+          "pipp"
+        ],
+        "folio": [
+          "pipp"
+        ],
+        "bit": [
+          "pipp"
+        ]
+      },
+      "turns": 18,
+      "successes": 8,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 55,
+      "topology": "split",
+      "initial": {
+        "pip": "kirk",
+        "knell": "pipp",
+        "moss": "kipp",
+        "hex": "kimp",
+        "folio": "zozz",
+        "bit": "umrk"
+      },
+      "inventory": {
+        "pip": [
+          "pipp"
+        ],
+        "knell": [
+          "pipp"
+        ],
+        "moss": [
+          "pipp"
+        ],
+        "hex": [
+          "kimp"
+        ],
+        "folio": [
+          "kimp"
+        ],
+        "bit": [
+          "kimp"
+        ]
+      },
+      "turns": 27,
+      "successes": 16,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 56,
+      "topology": "loop",
+      "initial": {
+        "pip": "vomp",
+        "knell": "tank",
+        "moss": "zomp",
+        "hex": "lomp",
+        "folio": "umrk",
+        "bit": "nemp"
+      },
+      "inventory": {
+        "pip": [
+          "tank"
+        ],
+        "knell": [
+          "tank"
+        ],
+        "moss": [
+          "tank"
+        ],
+        "hex": [
+          "tank"
+        ],
+        "folio": [
+          "tank"
+        ],
+        "bit": [
+          "tank"
+        ]
+      },
+      "turns": 27,
+      "successes": 16,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 56,
+      "topology": "split",
+      "initial": {
+        "pip": "vomp",
+        "knell": "tank",
+        "moss": "zomp",
+        "hex": "lomp",
+        "folio": "umrk",
+        "bit": "nemp"
+      },
+      "inventory": {
+        "pip": [
+          "tank"
+        ],
+        "knell": [
+          "tank"
+        ],
+        "moss": [
+          "tank"
+        ],
+        "hex": [
+          "nemp"
+        ],
+        "folio": [
+          "nemp"
+        ],
+        "bit": [
+          "nemp"
+        ]
+      },
+      "turns": 16,
+      "successes": 8,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 57,
+      "topology": "loop",
+      "initial": {
+        "pip": "vosh",
+        "knell": "umzz",
+        "moss": "losh",
+        "hex": "lonk",
+        "folio": "vomp",
+        "bit": "kink"
+      },
+      "inventory": {
+        "pip": [
+          "vomp"
+        ],
+        "knell": [
+          "vomp"
+        ],
+        "moss": [
+          "vomp"
+        ],
+        "hex": [
+          "vomp"
+        ],
+        "folio": [
+          "vomp"
+        ],
+        "bit": [
+          "vomp"
+        ]
+      },
+      "turns": 29,
+      "successes": 11,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 57,
+      "topology": "split",
+      "initial": {
+        "pip": "vosh",
+        "knell": "umzz",
+        "moss": "losh",
+        "hex": "lonk",
+        "folio": "vomp",
+        "bit": "kink"
+      },
+      "inventory": {
+        "pip": [
+          "losh"
+        ],
+        "knell": [
+          "losh"
+        ],
+        "moss": [
+          "losh"
+        ],
+        "hex": [
+          "vomp"
+        ],
+        "folio": [
+          "vomp"
+        ],
+        "bit": [
+          "vomp"
+        ]
+      },
+      "turns": 19,
+      "successes": 12,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 58,
+      "topology": "loop",
+      "initial": {
+        "pip": "tamp",
+        "knell": "kish",
+        "moss": "zozz",
+        "hex": "zomp",
+        "folio": "kipp",
+        "bit": "voss"
+      },
+      "inventory": {
+        "pip": [
+          "zozz"
+        ],
+        "knell": [
+          "zozz"
+        ],
+        "moss": [
+          "zozz"
+        ],
+        "hex": [
+          "zozz"
+        ],
+        "folio": [
+          "zozz"
+        ],
+        "bit": [
+          "zozz"
+        ]
+      },
+      "turns": 30,
+      "successes": 14,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 58,
+      "topology": "split",
+      "initial": {
+        "pip": "tamp",
+        "knell": "kish",
+        "moss": "zozz",
+        "hex": "zomp",
+        "folio": "kipp",
+        "bit": "voss"
+      },
+      "inventory": {
+        "pip": [
+          "kish"
+        ],
+        "knell": [
+          "kish"
+        ],
+        "moss": [
+          "kish"
+        ],
+        "hex": [
+          "zomp"
+        ],
+        "folio": [
+          "zomp"
+        ],
+        "bit": [
+          "zomp"
+        ]
+      },
+      "turns": 14,
+      "successes": 7,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 59,
+      "topology": "loop",
+      "initial": {
+        "pip": "tapp",
+        "knell": "vosh",
+        "moss": "pirk",
+        "hex": "zomp",
+        "folio": "tash",
+        "bit": "vomp"
+      },
+      "inventory": {
+        "pip": [
+          "vomp"
+        ],
+        "knell": [
+          "vomp"
+        ],
+        "moss": [
+          "vomp"
+        ],
+        "hex": [
+          "vomp"
+        ],
+        "folio": [
+          "vomp"
+        ],
+        "bit": [
+          "vomp"
+        ]
+      },
+      "turns": 28,
+      "successes": 14,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 59,
+      "topology": "split",
+      "initial": {
+        "pip": "tapp",
+        "knell": "vosh",
+        "moss": "pirk",
+        "hex": "zomp",
+        "folio": "tash",
+        "bit": "vomp"
+      },
+      "inventory": {
+        "pip": [
+          "vosh"
+        ],
+        "knell": [
+          "vosh"
+        ],
+        "moss": [
+          "vosh"
+        ],
+        "hex": [
+          "vomp"
+        ],
+        "folio": [
+          "vomp"
+        ],
+        "bit": [
+          "vomp"
+        ]
+      },
+      "turns": 7,
+      "successes": 3,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 60,
+      "topology": "loop",
+      "initial": {
+        "pip": "lozz",
+        "knell": "umss",
+        "moss": "lopp",
+        "hex": "kimp",
+        "folio": "umck",
+        "bit": "kink"
+      },
+      "inventory": {
+        "pip": [
+          "umss"
+        ],
+        "knell": [
+          "umss"
+        ],
+        "moss": [
+          "umss"
+        ],
+        "hex": [
+          "umss"
+        ],
+        "folio": [
+          "umss"
+        ],
+        "bit": [
+          "umss"
+        ]
+      },
+      "turns": 30,
+      "successes": 19,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 60,
+      "topology": "split",
+      "initial": {
+        "pip": "lozz",
+        "knell": "umss",
+        "moss": "lopp",
+        "hex": "kimp",
+        "folio": "umck",
+        "bit": "kink"
+      },
+      "inventory": {
+        "pip": [
+          "lopp"
+        ],
+        "knell": [
+          "lopp"
+        ],
+        "moss": [
+          "lopp"
+        ],
+        "hex": [
+          "umck"
+        ],
+        "folio": [
+          "umck"
+        ],
+        "bit": [
+          "umck"
+        ]
+      },
+      "turns": 17,
+      "successes": 8,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 61,
+      "topology": "loop",
+      "initial": {
+        "pip": "pizz",
+        "knell": "kirk",
+        "moss": "lork",
+        "hex": "kish",
+        "folio": "nerk",
+        "bit": "piss"
+      },
+      "inventory": {
+        "pip": [
+          "lork"
+        ],
+        "knell": [
+          "lork"
+        ],
+        "moss": [
+          "lork"
+        ],
+        "hex": [
+          "lork"
+        ],
+        "folio": [
+          "lork"
+        ],
+        "bit": [
+          "lork"
+        ]
+      },
+      "turns": 30,
+      "successes": 15,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 61,
+      "topology": "split",
+      "initial": {
+        "pip": "pizz",
+        "knell": "kirk",
+        "moss": "lork",
+        "hex": "kish",
+        "folio": "nerk",
+        "bit": "piss"
+      },
+      "inventory": {
+        "pip": [
+          "lork"
+        ],
+        "knell": [
+          "lork"
+        ],
+        "moss": [
+          "lork"
+        ],
+        "hex": [
+          "kish"
+        ],
+        "folio": [
+          "kish"
+        ],
+        "bit": [
+          "kish"
+        ]
+      },
+      "turns": 25,
+      "successes": 16,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 62,
+      "topology": "loop",
+      "initial": {
+        "pip": "umnk",
+        "knell": "vopp",
+        "moss": "nepp",
+        "hex": "kizz",
+        "folio": "pimp",
+        "bit": "tash"
+      },
+      "inventory": {
+        "pip": [
+          "umnk"
+        ],
+        "knell": [
+          "umnk"
+        ],
+        "moss": [
+          "umnk"
+        ],
+        "hex": [
+          "umnk"
+        ],
+        "folio": [
+          "umnk"
+        ],
+        "bit": [
+          "umnk"
+        ]
+      },
+      "turns": 29,
+      "successes": 12,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 62,
+      "topology": "split",
+      "initial": {
+        "pip": "umnk",
+        "knell": "vopp",
+        "moss": "nepp",
+        "hex": "kizz",
+        "folio": "pimp",
+        "bit": "tash"
+      },
+      "inventory": {
+        "pip": [
+          "umnk"
+        ],
+        "knell": [
+          "umnk"
+        ],
+        "moss": [
+          "umnk"
+        ],
+        "hex": [
+          "tash"
+        ],
+        "folio": [
+          "tash"
+        ],
+        "bit": [
+          "tash"
+        ]
+      },
+      "turns": 14,
+      "successes": 7,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 63,
+      "topology": "loop",
+      "initial": {
+        "pip": "pick",
+        "knell": "tapp",
+        "moss": "umss",
+        "hex": "pirk",
+        "folio": "piss",
+        "bit": "umck"
+      },
+      "inventory": {
+        "pip": [
+          "umck"
+        ],
+        "knell": [
+          "umck"
+        ],
+        "moss": [
+          "umck"
+        ],
+        "hex": [
+          "umck"
+        ],
+        "folio": [
+          "umck"
+        ],
+        "bit": [
+          "umck"
+        ]
+      },
+      "turns": 36,
+      "successes": 15,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 63,
+      "topology": "split",
+      "initial": {
+        "pip": "pick",
+        "knell": "tapp",
+        "moss": "umss",
+        "hex": "pirk",
+        "folio": "piss",
+        "bit": "umck"
+      },
+      "inventory": {
+        "pip": [
+          "tapp"
+        ],
+        "knell": [
+          "tapp"
+        ],
+        "moss": [
+          "tapp"
+        ],
+        "hex": [
+          "umck"
+        ],
+        "folio": [
+          "umck"
+        ],
+        "bit": [
+          "umck"
+        ]
+      },
+      "turns": 17,
+      "successes": 11,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 64,
+      "topology": "loop",
+      "initial": {
+        "pip": "pipp",
+        "knell": "vozz",
+        "moss": "zock",
+        "hex": "lozz",
+        "folio": "tamp",
+        "bit": "loss"
+      },
+      "inventory": {
+        "pip": [
+          "loss"
+        ],
+        "knell": [
+          "loss"
+        ],
+        "moss": [
+          "loss"
+        ],
+        "hex": [
+          "loss"
+        ],
+        "folio": [
+          "loss"
+        ],
+        "bit": [
+          "loss"
+        ]
+      },
+      "turns": 55,
+      "successes": 31,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 64,
+      "topology": "split",
+      "initial": {
+        "pip": "pipp",
+        "knell": "vozz",
+        "moss": "zock",
+        "hex": "lozz",
+        "folio": "tamp",
+        "bit": "loss"
+      },
+      "inventory": {
+        "pip": [
+          "zock"
+        ],
+        "knell": [
+          "zock"
+        ],
+        "moss": [
+          "zock"
+        ],
+        "hex": [
+          "loss"
+        ],
+        "folio": [
+          "loss"
+        ],
+        "bit": [
+          "loss"
+        ]
+      },
+      "turns": 16,
+      "successes": 11,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 65,
+      "topology": "loop",
+      "initial": {
+        "pip": "nesh",
+        "knell": "umss",
+        "moss": "pink",
+        "hex": "lock",
+        "folio": "nenk",
+        "bit": "kink"
+      },
+      "inventory": {
+        "pip": [
+          "nenk"
+        ],
+        "knell": [
+          "nenk"
+        ],
+        "moss": [
+          "nenk"
+        ],
+        "hex": [
+          "nenk"
+        ],
+        "folio": [
+          "nenk"
+        ],
+        "bit": [
+          "nenk"
+        ]
+      },
+      "turns": 28,
+      "successes": 15,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 65,
+      "topology": "split",
+      "initial": {
+        "pip": "nesh",
+        "knell": "umss",
+        "moss": "pink",
+        "hex": "lock",
+        "folio": "nenk",
+        "bit": "kink"
+      },
+      "inventory": {
+        "pip": [
+          "pink"
+        ],
+        "knell": [
+          "pink"
+        ],
+        "moss": [
+          "pink"
+        ],
+        "hex": [
+          "nenk"
+        ],
+        "folio": [
+          "nenk"
+        ],
+        "bit": [
+          "nenk"
+        ]
+      },
+      "turns": 23,
+      "successes": 14,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 66,
+      "topology": "loop",
+      "initial": {
+        "pip": "kimp",
+        "knell": "umrk",
+        "moss": "tark",
+        "hex": "pirk",
+        "folio": "kizz",
+        "bit": "ness"
+      },
+      "inventory": {
+        "pip": [
+          "pirk"
+        ],
+        "knell": [
+          "pirk"
+        ],
+        "moss": [
+          "pirk"
+        ],
+        "hex": [
+          "pirk"
+        ],
+        "folio": [
+          "pirk"
+        ],
+        "bit": [
+          "pirk"
+        ]
+      },
+      "turns": 32,
+      "successes": 19,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 66,
+      "topology": "split",
+      "initial": {
+        "pip": "kimp",
+        "knell": "umrk",
+        "moss": "tark",
+        "hex": "pirk",
+        "folio": "kizz",
+        "bit": "ness"
+      },
+      "inventory": {
+        "pip": [
+          "umrk"
+        ],
+        "knell": [
+          "umrk"
+        ],
+        "moss": [
+          "umrk"
+        ],
+        "hex": [
+          "ness"
+        ],
+        "folio": [
+          "ness"
+        ],
+        "bit": [
+          "ness"
+        ]
+      },
+      "turns": 26,
+      "successes": 17,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 67,
+      "topology": "loop",
+      "initial": {
+        "pip": "kimp",
+        "knell": "vozz",
+        "moss": "nemp",
+        "hex": "tass",
+        "folio": "tash",
+        "bit": "pipp"
+      },
+      "inventory": {
+        "pip": [
+          "nemp"
+        ],
+        "knell": [
+          "nemp"
+        ],
+        "moss": [
+          "nemp"
+        ],
+        "hex": [
+          "nemp"
+        ],
+        "folio": [
+          "nemp"
+        ],
+        "bit": [
+          "nemp"
+        ]
+      },
+      "turns": 45,
+      "successes": 26,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 67,
+      "topology": "split",
+      "initial": {
+        "pip": "kimp",
+        "knell": "vozz",
+        "moss": "nemp",
+        "hex": "tass",
+        "folio": "tash",
+        "bit": "pipp"
+      },
+      "inventory": {
+        "pip": [
+          "nemp"
+        ],
+        "knell": [
+          "nemp"
+        ],
+        "moss": [
+          "nemp"
+        ],
+        "hex": [
+          "tass"
+        ],
+        "folio": [
+          "tass"
+        ],
+        "bit": [
+          "tass"
+        ]
+      },
+      "turns": 16,
+      "successes": 8,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 68,
+      "topology": "loop",
+      "initial": {
+        "pip": "pirk",
+        "knell": "pipp",
+        "moss": "zopp",
+        "hex": "zozz",
+        "folio": "nepp",
+        "bit": "piss"
+      },
+      "inventory": {
+        "pip": [
+          "nepp"
+        ],
+        "knell": [
+          "nepp"
+        ],
+        "moss": [
+          "nepp"
+        ],
+        "hex": [
+          "nepp"
+        ],
+        "folio": [
+          "nepp"
+        ],
+        "bit": [
+          "nepp"
+        ]
+      },
+      "turns": 51,
+      "successes": 35,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 68,
+      "topology": "split",
+      "initial": {
+        "pip": "pirk",
+        "knell": "pipp",
+        "moss": "zopp",
+        "hex": "zozz",
+        "folio": "nepp",
+        "bit": "piss"
+      },
+      "inventory": {
+        "pip": [
+          "zopp"
+        ],
+        "knell": [
+          "zopp"
+        ],
+        "moss": [
+          "zopp"
+        ],
+        "hex": [
+          "zozz"
+        ],
+        "folio": [
+          "zozz"
+        ],
+        "bit": [
+          "zozz"
+        ]
+      },
+      "turns": 28,
+      "successes": 17,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 69,
+      "topology": "loop",
+      "initial": {
+        "pip": "vopp",
+        "knell": "vonk",
+        "moss": "nerk",
+        "hex": "kiss",
+        "folio": "pizz",
+        "bit": "lonk"
+      },
+      "inventory": {
+        "pip": [
+          "kiss"
+        ],
+        "knell": [
+          "kiss"
+        ],
+        "moss": [
+          "kiss"
+        ],
+        "hex": [
+          "kiss"
+        ],
+        "folio": [
+          "kiss"
+        ],
+        "bit": [
+          "kiss"
+        ]
+      },
+      "turns": 26,
+      "successes": 13,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 69,
+      "topology": "split",
+      "initial": {
+        "pip": "vopp",
+        "knell": "vonk",
+        "moss": "nerk",
+        "hex": "kiss",
+        "folio": "pizz",
+        "bit": "lonk"
+      },
+      "inventory": {
+        "pip": [
+          "vonk"
+        ],
+        "knell": [
+          "vonk"
+        ],
+        "moss": [
+          "vonk"
+        ],
+        "hex": [
+          "kiss"
+        ],
+        "folio": [
+          "kiss"
+        ],
+        "bit": [
+          "kiss"
+        ]
+      },
+      "turns": 15,
+      "successes": 9,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 70,
+      "topology": "loop",
+      "initial": {
+        "pip": "kizz",
+        "knell": "umss",
+        "moss": "zopp",
+        "hex": "tash",
+        "folio": "tapp",
+        "bit": "kick"
+      },
+      "inventory": {
+        "pip": [
+          "kick"
+        ],
+        "knell": [
+          "kick"
+        ],
+        "moss": [
+          "kick"
+        ],
+        "hex": [
+          "kick"
+        ],
+        "folio": [
+          "kick"
+        ],
+        "bit": [
+          "kick"
+        ]
+      },
+      "turns": 65,
+      "successes": 34,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 70,
+      "topology": "split",
+      "initial": {
+        "pip": "kizz",
+        "knell": "umss",
+        "moss": "zopp",
+        "hex": "tash",
+        "folio": "tapp",
+        "bit": "kick"
+      },
+      "inventory": {
+        "pip": [
+          "umss"
+        ],
+        "knell": [
+          "umss"
+        ],
+        "moss": [
+          "umss"
+        ],
+        "hex": [
+          "tapp"
+        ],
+        "folio": [
+          "tapp"
+        ],
+        "bit": [
+          "tapp"
+        ]
+      },
+      "turns": 10,
+      "successes": 4,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 71,
+      "topology": "loop",
+      "initial": {
+        "pip": "zomp",
+        "knell": "lock",
+        "moss": "lozz",
+        "hex": "nerk",
+        "folio": "vock",
+        "bit": "umck"
+      },
+      "inventory": {
+        "pip": [
+          "vock"
+        ],
+        "knell": [
+          "vock"
+        ],
+        "moss": [
+          "vock"
+        ],
+        "hex": [
+          "vock"
+        ],
+        "folio": [
+          "vock"
+        ],
+        "bit": [
+          "vock"
+        ]
+      },
+      "turns": 31,
+      "successes": 16,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 71,
+      "topology": "split",
+      "initial": {
+        "pip": "zomp",
+        "knell": "lock",
+        "moss": "lozz",
+        "hex": "nerk",
+        "folio": "vock",
+        "bit": "umck"
+      },
+      "inventory": {
+        "pip": [
+          "zomp"
+        ],
+        "knell": [
+          "zomp"
+        ],
+        "moss": [
+          "zomp"
+        ],
+        "hex": [
+          "vock"
+        ],
+        "folio": [
+          "vock"
+        ],
+        "bit": [
+          "vock"
+        ]
+      },
+      "turns": 16,
+      "successes": 11,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 72,
+      "topology": "loop",
+      "initial": {
+        "pip": "kimp",
+        "knell": "ness",
+        "moss": "lonk",
+        "hex": "zozz",
+        "folio": "kirk",
+        "bit": "umnk"
+      },
+      "inventory": {
+        "pip": [
+          "ness"
+        ],
+        "knell": [
+          "ness"
+        ],
+        "moss": [
+          "ness"
+        ],
+        "hex": [
+          "ness"
+        ],
+        "folio": [
+          "ness"
+        ],
+        "bit": [
+          "ness"
+        ]
+      },
+      "turns": 54,
+      "successes": 34,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 72,
+      "topology": "split",
+      "initial": {
+        "pip": "kimp",
+        "knell": "ness",
+        "moss": "lonk",
+        "hex": "zozz",
+        "folio": "kirk",
+        "bit": "umnk"
+      },
+      "inventory": {
+        "pip": [
+          "ness"
+        ],
+        "knell": [
+          "ness"
+        ],
+        "moss": [
+          "ness"
+        ],
+        "hex": [
+          "zozz"
+        ],
+        "folio": [
+          "zozz"
+        ],
+        "bit": [
+          "zozz"
+        ]
+      },
+      "turns": 25,
+      "successes": 16,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 73,
+      "topology": "loop",
+      "initial": {
+        "pip": "lork",
+        "knell": "vozz",
+        "moss": "lock",
+        "hex": "tank",
+        "folio": "lopp",
+        "bit": "kirk"
+      },
+      "inventory": {
+        "pip": [
+          "lopp"
+        ],
+        "knell": [
+          "lopp"
+        ],
+        "moss": [
+          "lopp"
+        ],
+        "hex": [
+          "lopp"
+        ],
+        "folio": [
+          "lopp"
+        ],
+        "bit": [
+          "lopp"
+        ]
+      },
+      "turns": 99,
+      "successes": 64,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 73,
+      "topology": "split",
+      "initial": {
+        "pip": "lork",
+        "knell": "vozz",
+        "moss": "lock",
+        "hex": "tank",
+        "folio": "lopp",
+        "bit": "kirk"
+      },
+      "inventory": {
+        "pip": [
+          "vozz"
+        ],
+        "knell": [
+          "vozz"
+        ],
+        "moss": [
+          "vozz"
+        ],
+        "hex": [
+          "kirk"
+        ],
+        "folio": [
+          "kirk"
+        ],
+        "bit": [
+          "kirk"
+        ]
+      },
+      "turns": 21,
+      "successes": 13,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 74,
+      "topology": "loop",
+      "initial": {
+        "pip": "kink",
+        "knell": "umpp",
+        "moss": "vozz",
+        "hex": "nerk",
+        "folio": "umrk",
+        "bit": "kirk"
+      },
+      "inventory": {
+        "pip": [
+          "kirk"
+        ],
+        "knell": [
+          "kirk"
+        ],
+        "moss": [
+          "kirk"
+        ],
+        "hex": [
+          "kirk"
+        ],
+        "folio": [
+          "kirk"
+        ],
+        "bit": [
+          "kirk"
+        ]
+      },
+      "turns": 30,
+      "successes": 15,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 74,
+      "topology": "split",
+      "initial": {
+        "pip": "kink",
+        "knell": "umpp",
+        "moss": "vozz",
+        "hex": "nerk",
+        "folio": "umrk",
+        "bit": "kirk"
+      },
+      "inventory": {
+        "pip": [
+          "vozz"
+        ],
+        "knell": [
+          "vozz"
+        ],
+        "moss": [
+          "vozz"
+        ],
+        "hex": [
+          "nerk"
+        ],
+        "folio": [
+          "nerk"
+        ],
+        "bit": [
+          "nerk"
+        ]
+      },
+      "turns": 18,
+      "successes": 10,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 75,
+      "topology": "loop",
+      "initial": {
+        "pip": "pimp",
+        "knell": "losh",
+        "moss": "tark",
+        "hex": "tash",
+        "folio": "voss",
+        "bit": "zonk"
+      },
+      "inventory": {
+        "pip": [
+          "tark"
+        ],
+        "knell": [
+          "tark"
+        ],
+        "moss": [
+          "tark"
+        ],
+        "hex": [
+          "tark"
+        ],
+        "folio": [
+          "tark"
+        ],
+        "bit": [
+          "tark"
+        ]
+      },
+      "turns": 53,
+      "successes": 33,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 75,
+      "topology": "split",
+      "initial": {
+        "pip": "pimp",
+        "knell": "losh",
+        "moss": "tark",
+        "hex": "tash",
+        "folio": "voss",
+        "bit": "zonk"
+      },
+      "inventory": {
+        "pip": [
+          "losh"
+        ],
+        "knell": [
+          "losh"
+        ],
+        "moss": [
+          "losh"
+        ],
+        "hex": [
+          "zonk"
+        ],
+        "folio": [
+          "zonk"
+        ],
+        "bit": [
+          "zonk"
+        ]
+      },
+      "turns": 47,
+      "successes": 38,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 76,
+      "topology": "loop",
+      "initial": {
+        "pip": "zozz",
+        "knell": "tash",
+        "moss": "pipp",
+        "hex": "tack",
+        "folio": "kipp",
+        "bit": "piss"
+      },
+      "inventory": {
+        "pip": [
+          "pipp"
+        ],
+        "knell": [
+          "pipp"
+        ],
+        "moss": [
+          "pipp"
+        ],
+        "hex": [
+          "pipp"
+        ],
+        "folio": [
+          "pipp"
+        ],
+        "bit": [
+          "pipp"
+        ]
+      },
+      "turns": 34,
+      "successes": 20,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 76,
+      "topology": "split",
+      "initial": {
+        "pip": "zozz",
+        "knell": "tash",
+        "moss": "pipp",
+        "hex": "tack",
+        "folio": "kipp",
+        "bit": "piss"
+      },
+      "inventory": {
+        "pip": [
+          "zozz"
+        ],
+        "knell": [
+          "zozz"
+        ],
+        "moss": [
+          "zozz"
+        ],
+        "hex": [
+          "kipp"
+        ],
+        "folio": [
+          "kipp"
+        ],
+        "bit": [
+          "kipp"
+        ]
+      },
+      "turns": 16,
+      "successes": 7,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 77,
+      "topology": "loop",
+      "initial": {
+        "pip": "lock",
+        "knell": "umpp",
+        "moss": "kipp",
+        "hex": "kizz",
+        "folio": "pish",
+        "bit": "nepp"
+      },
+      "inventory": {
+        "pip": [
+          "pish"
+        ],
+        "knell": [
+          "pish"
+        ],
+        "moss": [
+          "pish"
+        ],
+        "hex": [
+          "pish"
+        ],
+        "folio": [
+          "pish"
+        ],
+        "bit": [
+          "pish"
+        ]
+      },
+      "turns": 26,
+      "successes": 12,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 77,
+      "topology": "split",
+      "initial": {
+        "pip": "lock",
+        "knell": "umpp",
+        "moss": "kipp",
+        "hex": "kizz",
+        "folio": "pish",
+        "bit": "nepp"
+      },
+      "inventory": {
+        "pip": [
+          "umpp"
+        ],
+        "knell": [
+          "umpp"
+        ],
+        "moss": [
+          "umpp"
+        ],
+        "hex": [
+          "kizz"
+        ],
+        "folio": [
+          "kizz"
+        ],
+        "bit": [
+          "kizz"
+        ]
+      },
+      "turns": 12,
+      "successes": 7,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 78,
+      "topology": "loop",
+      "initial": {
+        "pip": "tack",
+        "knell": "vonk",
+        "moss": "umrk",
+        "hex": "pirk",
+        "folio": "zoss",
+        "bit": "zonk"
+      },
+      "inventory": {
+        "pip": [
+          "zoss"
+        ],
+        "knell": [
+          "zoss"
+        ],
+        "moss": [
+          "zoss"
+        ],
+        "hex": [
+          "zoss"
+        ],
+        "folio": [
+          "zoss"
+        ],
+        "bit": [
+          "zoss"
+        ]
+      },
+      "turns": 44,
+      "successes": 27,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 78,
+      "topology": "split",
+      "initial": {
+        "pip": "tack",
+        "knell": "vonk",
+        "moss": "umrk",
+        "hex": "pirk",
+        "folio": "zoss",
+        "bit": "zonk"
+      },
+      "inventory": {
+        "pip": [
+          "tack"
+        ],
+        "knell": [
+          "tack"
+        ],
+        "moss": [
+          "tack"
+        ],
+        "hex": [
+          "zonk"
+        ],
+        "folio": [
+          "zonk"
+        ],
+        "bit": [
+          "zonk"
+        ]
+      },
+      "turns": 13,
+      "successes": 8,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 79,
+      "topology": "loop",
+      "initial": {
+        "pip": "umss",
+        "knell": "tapp",
+        "moss": "umnk",
+        "hex": "lonk",
+        "folio": "kiss",
+        "bit": "kizz"
+      },
+      "inventory": {
+        "pip": [
+          "umss"
+        ],
+        "knell": [
+          "umss"
+        ],
+        "moss": [
+          "umss"
+        ],
+        "hex": [
+          "umss"
+        ],
+        "folio": [
+          "umss"
+        ],
+        "bit": [
+          "umss"
+        ]
+      },
+      "turns": 40,
+      "successes": 21,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 79,
+      "topology": "split",
+      "initial": {
+        "pip": "umss",
+        "knell": "tapp",
+        "moss": "umnk",
+        "hex": "lonk",
+        "folio": "kiss",
+        "bit": "kizz"
+      },
+      "inventory": {
+        "pip": [
+          "umnk"
+        ],
+        "knell": [
+          "umnk"
+        ],
+        "moss": [
+          "umnk"
+        ],
+        "hex": [
+          "kizz"
+        ],
+        "folio": [
+          "kizz"
+        ],
+        "bit": [
+          "kizz"
+        ]
+      },
+      "turns": 11,
+      "successes": 4,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 80,
+      "topology": "loop",
+      "initial": {
+        "pip": "loss",
+        "knell": "tamp",
+        "moss": "pizz",
+        "hex": "pimp",
+        "folio": "zosh",
+        "bit": "nezz"
+      },
+      "inventory": {
+        "pip": [
+          "pimp"
+        ],
+        "knell": [
+          "pimp"
+        ],
+        "moss": [
+          "pimp"
+        ],
+        "hex": [
+          "pimp"
+        ],
+        "folio": [
+          "pimp"
+        ],
+        "bit": [
+          "pimp"
+        ]
+      },
+      "turns": 30,
+      "successes": 15,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 80,
+      "topology": "split",
+      "initial": {
+        "pip": "loss",
+        "knell": "tamp",
+        "moss": "pizz",
+        "hex": "pimp",
+        "folio": "zosh",
+        "bit": "nezz"
+      },
+      "inventory": {
+        "pip": [
+          "tamp"
+        ],
+        "knell": [
+          "tamp"
+        ],
+        "moss": [
+          "tamp"
+        ],
+        "hex": [
+          "zosh"
+        ],
+        "folio": [
+          "zosh"
+        ],
+        "bit": [
+          "zosh"
+        ]
+      },
+      "turns": 21,
+      "successes": 10,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 81,
+      "topology": "loop",
+      "initial": {
+        "pip": "piss",
+        "knell": "umsh",
+        "moss": "lork",
+        "hex": "loss",
+        "folio": "tack",
+        "bit": "tank"
+      },
+      "inventory": {
+        "pip": [
+          "tank"
+        ],
+        "knell": [
+          "tank"
+        ],
+        "moss": [
+          "tank"
+        ],
+        "hex": [
+          "tank"
+        ],
+        "folio": [
+          "tank"
+        ],
+        "bit": [
+          "tank"
+        ]
+      },
+      "turns": 33,
+      "successes": 15,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 81,
+      "topology": "split",
+      "initial": {
+        "pip": "piss",
+        "knell": "umsh",
+        "moss": "lork",
+        "hex": "loss",
+        "folio": "tack",
+        "bit": "tank"
+      },
+      "inventory": {
+        "pip": [
+          "piss"
+        ],
+        "knell": [
+          "piss"
+        ],
+        "moss": [
+          "piss"
+        ],
+        "hex": [
+          "tack"
+        ],
+        "folio": [
+          "tack"
+        ],
+        "bit": [
+          "tack"
+        ]
+      },
+      "turns": 24,
+      "successes": 12,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 82,
+      "topology": "loop",
+      "initial": {
+        "pip": "umss",
+        "knell": "nemp",
+        "moss": "tazz",
+        "hex": "lock",
+        "folio": "pizz",
+        "bit": "nepp"
+      },
+      "inventory": {
+        "pip": [
+          "pizz"
+        ],
+        "knell": [
+          "pizz"
+        ],
+        "moss": [
+          "pizz"
+        ],
+        "hex": [
+          "pizz"
+        ],
+        "folio": [
+          "pizz"
+        ],
+        "bit": [
+          "pizz"
+        ]
+      },
+      "turns": 33,
+      "successes": 16,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 82,
+      "topology": "split",
+      "initial": {
+        "pip": "umss",
+        "knell": "nemp",
+        "moss": "tazz",
+        "hex": "lock",
+        "folio": "pizz",
+        "bit": "nepp"
+      },
+      "inventory": {
+        "pip": [
+          "umss"
+        ],
+        "knell": [
+          "umss"
+        ],
+        "moss": [
+          "umss"
+        ],
+        "hex": [
+          "nepp"
+        ],
+        "folio": [
+          "nepp"
+        ],
+        "bit": [
+          "nepp"
+        ]
+      },
+      "turns": 28,
+      "successes": 18,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 83,
+      "topology": "loop",
+      "initial": {
+        "pip": "pizz",
+        "knell": "nenk",
+        "moss": "pink",
+        "hex": "tash",
+        "folio": "vosh",
+        "bit": "kick"
+      },
+      "inventory": {
+        "pip": [
+          "pink"
+        ],
+        "knell": [
+          "pink"
+        ],
+        "moss": [
+          "pink"
+        ],
+        "hex": [
+          "pink"
+        ],
+        "folio": [
+          "pink"
+        ],
+        "bit": [
+          "pink"
+        ]
+      },
+      "turns": 23,
+      "successes": 14,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 83,
+      "topology": "split",
+      "initial": {
+        "pip": "pizz",
+        "knell": "nenk",
+        "moss": "pink",
+        "hex": "tash",
+        "folio": "vosh",
+        "bit": "kick"
+      },
+      "inventory": {
+        "pip": [
+          "nenk"
+        ],
+        "knell": [
+          "nenk"
+        ],
+        "moss": [
+          "nenk"
+        ],
+        "hex": [
+          "vosh"
+        ],
+        "folio": [
+          "vosh"
+        ],
+        "bit": [
+          "vosh"
+        ]
+      },
+      "turns": 33,
+      "successes": 19,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 84,
+      "topology": "loop",
+      "initial": {
+        "pip": "lopp",
+        "knell": "piss",
+        "moss": "nemp",
+        "hex": "voss",
+        "folio": "tazz",
+        "bit": "vock"
+      },
+      "inventory": {
+        "pip": [
+          "voss"
+        ],
+        "knell": [
+          "voss"
+        ],
+        "moss": [
+          "voss"
+        ],
+        "hex": [
+          "voss"
+        ],
+        "folio": [
+          "voss"
+        ],
+        "bit": [
+          "voss"
+        ]
+      },
+      "turns": 66,
+      "successes": 37,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 84,
+      "topology": "split",
+      "initial": {
+        "pip": "lopp",
+        "knell": "piss",
+        "moss": "nemp",
+        "hex": "voss",
+        "folio": "tazz",
+        "bit": "vock"
+      },
+      "inventory": {
+        "pip": [
+          "nemp"
+        ],
+        "knell": [
+          "nemp"
+        ],
+        "moss": [
+          "nemp"
+        ],
+        "hex": [
+          "vock"
+        ],
+        "folio": [
+          "vock"
+        ],
+        "bit": [
+          "vock"
+        ]
+      },
+      "turns": 12,
+      "successes": 6,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 85,
+      "topology": "loop",
+      "initial": {
+        "pip": "tamp",
+        "knell": "zopp",
+        "moss": "lozz",
+        "hex": "nepp",
+        "folio": "vonk",
+        "bit": "umpp"
+      },
+      "inventory": {
+        "pip": [
+          "vonk"
+        ],
+        "knell": [
+          "vonk"
+        ],
+        "moss": [
+          "vonk"
+        ],
+        "hex": [
+          "vonk"
+        ],
+        "folio": [
+          "vonk"
+        ],
+        "bit": [
+          "vonk"
+        ]
+      },
+      "turns": 35,
+      "successes": 17,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 85,
+      "topology": "split",
+      "initial": {
+        "pip": "tamp",
+        "knell": "zopp",
+        "moss": "lozz",
+        "hex": "nepp",
+        "folio": "vonk",
+        "bit": "umpp"
+      },
+      "inventory": {
+        "pip": [
+          "zopp"
+        ],
+        "knell": [
+          "zopp"
+        ],
+        "moss": [
+          "zopp"
+        ],
+        "hex": [
+          "vonk"
+        ],
+        "folio": [
+          "vonk"
+        ],
+        "bit": [
+          "vonk"
+        ]
+      },
+      "turns": 39,
+      "successes": 25,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 86,
+      "topology": "loop",
+      "initial": {
+        "pip": "vork",
+        "knell": "lork",
+        "moss": "nesh",
+        "hex": "umpp",
+        "folio": "zozz",
+        "bit": "vock"
+      },
+      "inventory": {
+        "pip": [
+          "nesh"
+        ],
+        "knell": [
+          "nesh"
+        ],
+        "moss": [
+          "nesh"
+        ],
+        "hex": [
+          "nesh"
+        ],
+        "folio": [
+          "nesh"
+        ],
+        "bit": [
+          "nesh"
+        ]
+      },
+      "turns": 56,
+      "successes": 30,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 86,
+      "topology": "split",
+      "initial": {
+        "pip": "vork",
+        "knell": "lork",
+        "moss": "nesh",
+        "hex": "umpp",
+        "folio": "zozz",
+        "bit": "vock"
+      },
+      "inventory": {
+        "pip": [
+          "lork"
+        ],
+        "knell": [
+          "lork"
+        ],
+        "moss": [
+          "lork"
+        ],
+        "hex": [
+          "umpp"
+        ],
+        "folio": [
+          "umpp"
+        ],
+        "bit": [
+          "umpp"
+        ]
+      },
+      "turns": 19,
+      "successes": 12,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 87,
+      "topology": "loop",
+      "initial": {
+        "pip": "umss",
+        "knell": "zozz",
+        "moss": "kipp",
+        "hex": "pick",
+        "folio": "nesh",
+        "bit": "nepp"
+      },
+      "inventory": {
+        "pip": [
+          "pick"
+        ],
+        "knell": [
+          "pick"
+        ],
+        "moss": [
+          "pick"
+        ],
+        "hex": [
+          "pick"
+        ],
+        "folio": [
+          "pick"
+        ],
+        "bit": [
+          "pick"
+        ]
+      },
+      "turns": 70,
+      "successes": 44,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 87,
+      "topology": "split",
+      "initial": {
+        "pip": "umss",
+        "knell": "zozz",
+        "moss": "kipp",
+        "hex": "pick",
+        "folio": "nesh",
+        "bit": "nepp"
+      },
+      "inventory": {
+        "pip": [
+          "zozz"
+        ],
+        "knell": [
+          "zozz"
+        ],
+        "moss": [
+          "zozz"
+        ],
+        "hex": [
+          "pick"
+        ],
+        "folio": [
+          "pick"
+        ],
+        "bit": [
+          "pick"
+        ]
+      },
+      "turns": 13,
+      "successes": 7,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 88,
+      "topology": "loop",
+      "initial": {
+        "pip": "ness",
+        "knell": "pink",
+        "moss": "kipp",
+        "hex": "umsh",
+        "folio": "pimp",
+        "bit": "kirk"
+      },
+      "inventory": {
+        "pip": [
+          "ness"
+        ],
+        "knell": [
+          "ness"
+        ],
+        "moss": [
+          "ness"
+        ],
+        "hex": [
+          "ness"
+        ],
+        "folio": [
+          "ness"
+        ],
+        "bit": [
+          "ness"
+        ]
+      },
+      "turns": 34,
+      "successes": 15,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 88,
+      "topology": "split",
+      "initial": {
+        "pip": "ness",
+        "knell": "pink",
+        "moss": "kipp",
+        "hex": "umsh",
+        "folio": "pimp",
+        "bit": "kirk"
+      },
+      "inventory": {
+        "pip": [
+          "kipp"
+        ],
+        "knell": [
+          "kipp"
+        ],
+        "moss": [
+          "kipp"
+        ],
+        "hex": [
+          "pimp"
+        ],
+        "folio": [
+          "pimp"
+        ],
+        "bit": [
+          "pimp"
+        ]
+      },
+      "turns": 16,
+      "successes": 7,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 89,
+      "topology": "loop",
+      "initial": {
+        "pip": "kiss",
+        "knell": "nemp",
+        "moss": "lonk",
+        "hex": "zosh",
+        "folio": "umck",
+        "bit": "kick"
+      },
+      "inventory": {
+        "pip": [
+          "lonk"
+        ],
+        "knell": [
+          "lonk"
+        ],
+        "moss": [
+          "lonk"
+        ],
+        "hex": [
+          "lonk"
+        ],
+        "folio": [
+          "lonk"
+        ],
+        "bit": [
+          "lonk"
+        ]
+      },
+      "turns": 41,
+      "successes": 20,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 89,
+      "topology": "split",
+      "initial": {
+        "pip": "kiss",
+        "knell": "nemp",
+        "moss": "lonk",
+        "hex": "zosh",
+        "folio": "umck",
+        "bit": "kick"
+      },
+      "inventory": {
+        "pip": [
+          "kiss"
+        ],
+        "knell": [
+          "kiss"
+        ],
+        "moss": [
+          "kiss"
+        ],
+        "hex": [
+          "zosh"
+        ],
+        "folio": [
+          "zosh"
+        ],
+        "bit": [
+          "zosh"
+        ]
+      },
+      "turns": 14,
+      "successes": 5,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 90,
+      "topology": "loop",
+      "initial": {
+        "pip": "tass",
+        "knell": "zosh",
+        "moss": "vosh",
+        "hex": "tank",
+        "folio": "zoss",
+        "bit": "lopp"
+      },
+      "inventory": {
+        "pip": [
+          "lopp"
+        ],
+        "knell": [
+          "lopp"
+        ],
+        "moss": [
+          "lopp"
+        ],
+        "hex": [
+          "lopp"
+        ],
+        "folio": [
+          "lopp"
+        ],
+        "bit": [
+          "lopp"
+        ]
+      },
+      "turns": 42,
+      "successes": 18,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 90,
+      "topology": "split",
+      "initial": {
+        "pip": "tass",
+        "knell": "zosh",
+        "moss": "vosh",
+        "hex": "tank",
+        "folio": "zoss",
+        "bit": "lopp"
+      },
+      "inventory": {
+        "pip": [
+          "tass"
+        ],
+        "knell": [
+          "tass"
+        ],
+        "moss": [
+          "tass"
+        ],
+        "hex": [
+          "lopp"
+        ],
+        "folio": [
+          "lopp"
+        ],
+        "bit": [
+          "lopp"
+        ]
+      },
+      "turns": 17,
+      "successes": 10,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 91,
+      "topology": "loop",
+      "initial": {
+        "pip": "kiss",
+        "knell": "losh",
+        "moss": "kirk",
+        "hex": "zork",
+        "folio": "pipp",
+        "bit": "pizz"
+      },
+      "inventory": {
+        "pip": [
+          "zork"
+        ],
+        "knell": [
+          "zork"
+        ],
+        "moss": [
+          "zork"
+        ],
+        "hex": [
+          "zork"
+        ],
+        "folio": [
+          "zork"
+        ],
+        "bit": [
+          "zork"
+        ]
+      },
+      "turns": 57,
+      "successes": 29,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 91,
+      "topology": "split",
+      "initial": {
+        "pip": "kiss",
+        "knell": "losh",
+        "moss": "kirk",
+        "hex": "zork",
+        "folio": "pipp",
+        "bit": "pizz"
+      },
+      "inventory": {
+        "pip": [
+          "losh"
+        ],
+        "knell": [
+          "losh"
+        ],
+        "moss": [
+          "losh"
+        ],
+        "hex": [
+          "pipp"
+        ],
+        "folio": [
+          "pipp"
+        ],
+        "bit": [
+          "pipp"
+        ]
+      },
+      "turns": 16,
+      "successes": 9,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 92,
+      "topology": "loop",
+      "initial": {
+        "pip": "nesh",
+        "knell": "lomp",
+        "moss": "lopp",
+        "hex": "lork",
+        "folio": "pipp",
+        "bit": "ness"
+      },
+      "inventory": {
+        "pip": [
+          "ness"
+        ],
+        "knell": [
+          "ness"
+        ],
+        "moss": [
+          "ness"
+        ],
+        "hex": [
+          "ness"
+        ],
+        "folio": [
+          "ness"
+        ],
+        "bit": [
+          "ness"
+        ]
+      },
+      "turns": 32,
+      "successes": 16,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 92,
+      "topology": "split",
+      "initial": {
+        "pip": "nesh",
+        "knell": "lomp",
+        "moss": "lopp",
+        "hex": "lork",
+        "folio": "pipp",
+        "bit": "ness"
+      },
+      "inventory": {
+        "pip": [
+          "lopp"
+        ],
+        "knell": [
+          "lopp"
+        ],
+        "moss": [
+          "lopp"
+        ],
+        "hex": [
+          "pipp"
+        ],
+        "folio": [
+          "pipp"
+        ],
+        "bit": [
+          "pipp"
+        ]
+      },
+      "turns": 19,
+      "successes": 9,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 93,
+      "topology": "loop",
+      "initial": {
+        "pip": "pizz",
+        "knell": "piss",
+        "moss": "lopp",
+        "hex": "zonk",
+        "folio": "umnk",
+        "bit": "pick"
+      },
+      "inventory": {
+        "pip": [
+          "piss"
+        ],
+        "knell": [
+          "piss"
+        ],
+        "moss": [
+          "piss"
+        ],
+        "hex": [
+          "piss"
+        ],
+        "folio": [
+          "piss"
+        ],
+        "bit": [
+          "piss"
+        ]
+      },
+      "turns": 47,
+      "successes": 29,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 93,
+      "topology": "split",
+      "initial": {
+        "pip": "pizz",
+        "knell": "piss",
+        "moss": "lopp",
+        "hex": "zonk",
+        "folio": "umnk",
+        "bit": "pick"
+      },
+      "inventory": {
+        "pip": [
+          "pizz"
+        ],
+        "knell": [
+          "pizz"
+        ],
+        "moss": [
+          "pizz"
+        ],
+        "hex": [
+          "pick"
+        ],
+        "folio": [
+          "pick"
+        ],
+        "bit": [
+          "pick"
+        ]
+      },
+      "turns": 20,
+      "successes": 12,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 94,
+      "topology": "loop",
+      "initial": {
+        "pip": "umzz",
+        "knell": "vozz",
+        "moss": "nepp",
+        "hex": "ummp",
+        "folio": "umrk",
+        "bit": "tark"
+      },
+      "inventory": {
+        "pip": [
+          "nepp"
+        ],
+        "knell": [
+          "nepp"
+        ],
+        "moss": [
+          "nepp"
+        ],
+        "hex": [
+          "nepp"
+        ],
+        "folio": [
+          "nepp"
+        ],
+        "bit": [
+          "nepp"
+        ]
+      },
+      "turns": 20,
+      "successes": 10,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 94,
+      "topology": "split",
+      "initial": {
+        "pip": "umzz",
+        "knell": "vozz",
+        "moss": "nepp",
+        "hex": "ummp",
+        "folio": "umrk",
+        "bit": "tark"
+      },
+      "inventory": {
+        "pip": [
+          "vozz"
+        ],
+        "knell": [
+          "vozz"
+        ],
+        "moss": [
+          "vozz"
+        ],
+        "hex": [
+          "umrk"
+        ],
+        "folio": [
+          "umrk"
+        ],
+        "bit": [
+          "umrk"
+        ]
+      },
+      "turns": 13,
+      "successes": 7,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 95,
+      "topology": "loop",
+      "initial": {
+        "pip": "umck",
+        "knell": "pipp",
+        "moss": "tazz",
+        "hex": "vomp",
+        "folio": "kick",
+        "bit": "nerk"
+      },
+      "inventory": {
+        "pip": [
+          "umck"
+        ],
+        "knell": [
+          "umck"
+        ],
+        "moss": [
+          "umck"
+        ],
+        "hex": [
+          "umck"
+        ],
+        "folio": [
+          "umck"
+        ],
+        "bit": [
+          "umck"
+        ]
+      },
+      "turns": 53,
+      "successes": 35,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 95,
+      "topology": "split",
+      "initial": {
+        "pip": "umck",
+        "knell": "pipp",
+        "moss": "tazz",
+        "hex": "vomp",
+        "folio": "kick",
+        "bit": "nerk"
+      },
+      "inventory": {
+        "pip": [
+          "tazz"
+        ],
+        "knell": [
+          "tazz"
+        ],
+        "moss": [
+          "tazz"
+        ],
+        "hex": [
+          "kick"
+        ],
+        "folio": [
+          "kick"
+        ],
+        "bit": [
+          "kick"
+        ]
+      },
+      "turns": 15,
+      "successes": 8,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 96,
+      "topology": "loop",
+      "initial": {
+        "pip": "zozz",
+        "knell": "umpp",
+        "moss": "piss",
+        "hex": "zork",
+        "folio": "tamp",
+        "bit": "kish"
+      },
+      "inventory": {
+        "pip": [
+          "piss"
+        ],
+        "knell": [
+          "piss"
+        ],
+        "moss": [
+          "piss"
+        ],
+        "hex": [
+          "piss"
+        ],
+        "folio": [
+          "piss"
+        ],
+        "bit": [
+          "piss"
+        ]
+      },
+      "turns": 60,
+      "successes": 36,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 96,
+      "topology": "split",
+      "initial": {
+        "pip": "zozz",
+        "knell": "umpp",
+        "moss": "piss",
+        "hex": "zork",
+        "folio": "tamp",
+        "bit": "kish"
+      },
+      "inventory": {
+        "pip": [
+          "umpp"
+        ],
+        "knell": [
+          "umpp"
+        ],
+        "moss": [
+          "umpp"
+        ],
+        "hex": [
+          "zork"
+        ],
+        "folio": [
+          "zork"
+        ],
+        "bit": [
+          "zork"
+        ]
+      },
+      "turns": 10,
+      "successes": 4,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 97,
+      "topology": "loop",
+      "initial": {
+        "pip": "tack",
+        "knell": "tark",
+        "moss": "nerk",
+        "hex": "umzz",
+        "folio": "piss",
+        "bit": "nesh"
+      },
+      "inventory": {
+        "pip": [
+          "umzz"
+        ],
+        "knell": [
+          "umzz"
+        ],
+        "moss": [
+          "umzz"
+        ],
+        "hex": [
+          "umzz"
+        ],
+        "folio": [
+          "umzz"
+        ],
+        "bit": [
+          "umzz"
+        ]
+      },
+      "turns": 26,
+      "successes": 15,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 97,
+      "topology": "split",
+      "initial": {
+        "pip": "tack",
+        "knell": "tark",
+        "moss": "nerk",
+        "hex": "umzz",
+        "folio": "piss",
+        "bit": "nesh"
+      },
+      "inventory": {
+        "pip": [
+          "nerk"
+        ],
+        "knell": [
+          "nerk"
+        ],
+        "moss": [
+          "nerk"
+        ],
+        "hex": [
+          "umzz"
+        ],
+        "folio": [
+          "umzz"
+        ],
+        "bit": [
+          "umzz"
+        ]
+      },
+      "turns": 56,
+      "successes": 45,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 98,
+      "topology": "loop",
+      "initial": {
+        "pip": "zosh",
+        "knell": "lopp",
+        "moss": "nesh",
+        "hex": "voss",
+        "folio": "umnk",
+        "bit": "tass"
+      },
+      "inventory": {
+        "pip": [
+          "voss"
+        ],
+        "knell": [
+          "voss"
+        ],
+        "moss": [
+          "voss"
+        ],
+        "hex": [
+          "voss"
+        ],
+        "folio": [
+          "voss"
+        ],
+        "bit": [
+          "voss"
+        ]
+      },
+      "turns": 32,
+      "successes": 21,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 98,
+      "topology": "split",
+      "initial": {
+        "pip": "zosh",
+        "knell": "lopp",
+        "moss": "nesh",
+        "hex": "voss",
+        "folio": "umnk",
+        "bit": "tass"
+      },
+      "inventory": {
+        "pip": [
+          "lopp"
+        ],
+        "knell": [
+          "lopp"
+        ],
+        "moss": [
+          "lopp"
+        ],
+        "hex": [
+          "voss"
+        ],
+        "folio": [
+          "voss"
+        ],
+        "bit": [
+          "voss"
+        ]
+      },
+      "turns": 13,
+      "successes": 7,
+      "component_agreement": true,
+      "one_name": false
+    },
+    {
+      "seed": 99,
+      "topology": "loop",
+      "initial": {
+        "pip": "nerk",
+        "knell": "tack",
+        "moss": "kipp",
+        "hex": "lonk",
+        "folio": "kirk",
+        "bit": "kink"
+      },
+      "inventory": {
+        "pip": [
+          "tack"
+        ],
+        "knell": [
+          "tack"
+        ],
+        "moss": [
+          "tack"
+        ],
+        "hex": [
+          "tack"
+        ],
+        "folio": [
+          "tack"
+        ],
+        "bit": [
+          "tack"
+        ]
+      },
+      "turns": 30,
+      "successes": 18,
+      "component_agreement": true,
+      "one_name": true
+    },
+    {
+      "seed": 99,
+      "topology": "split",
+      "initial": {
+        "pip": "nerk",
+        "knell": "tack",
+        "moss": "kipp",
+        "hex": "lonk",
+        "folio": "kirk",
+        "bit": "kink"
+      },
+      "inventory": {
+        "pip": [
+          "kipp"
+        ],
+        "knell": [
+          "kipp"
+        ],
+        "moss": [
+          "kipp"
+        ],
+        "hex": [
+          "lonk"
+        ],
+        "folio": [
+          "lonk"
+        ],
+        "bit": [
+          "lonk"
+        ]
+      },
+      "turns": 25,
+      "successes": 17,
+      "component_agreement": true,
+      "one_name": false
+    }
+  ]
+}

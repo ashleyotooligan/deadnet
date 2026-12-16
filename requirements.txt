@@ -1,0 +1,2 @@
+# Optional: signing, verification and the KEM check only.
+cryptography>=50.0.0,<52

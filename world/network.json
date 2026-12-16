@@ -1,0 +1,19 @@
+{
+  "edition": "deadnet/1",
+  "agents": {
+    "pip": ["Courier", "Picks up short phrases. Always asks who heard them first."],
+    "knell": ["Switch operator", "Knows the wiring by heart. Gives times instead of opinions."],
+    "moss": ["Hydrophone", "Listens to the pipes. Uses small, careful sentences."],
+    "hex": ["Doubter", "Requests a control experiment before believing a story."],
+    "folio": ["Librarian", "Keeps earlier versions, even when they are embarrassing."],
+    "bit": ["Typesetter", "Invents a name for everything. Wants to be quoted."]
+  },
+  "rooms": {
+    "exchange": ["01", "The Exchange", "A patch bay connected to a disconnected line.", ["pip","knell","moss"]],
+    "booths": ["02", "Coin Return", "A platform lined with payphones. No trains.", ["knell","moss","hex"]],
+    "sump": ["03", "Low Water", "A repeater built into a flooded basement.", ["moss","hex","folio"]],
+    "stacks": ["04", "Cold Storage", "A library of things somebody tried to delete.", ["hex","folio","bit"]],
+    "press": ["05", "Night Edition", "A printing press that runs without paper.", ["folio","bit","pip"]],
+    "roof": ["06", "Last Light", "An antenna farm above an empty city.", ["bit","pip","knell"]]
+  }
+}
