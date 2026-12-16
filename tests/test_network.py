@@ -30,6 +30,16 @@ class NetworkTests(unittest.TestCase):
             with self.subTest(who=who, parent=parent), self.assertRaises(ValueError):
                 Tape().add("exchange", who, parent, "", "test", "local")
 
+    def test_inbox_limit_counts_only_messages_the_resident_heard(self):
+        tape = episode()
+        for who in ("pip", "hex", "moss"):
+            visible = [e for e in tape.events if who in tape.audience(e["room"])]
+            self.assertEqual(tape.inbox(who), visible)
+            for limit in (0, 1, 8, 12, len(tape.events)):
+                with self.subTest(who=who, limit=limit):
+                    expected = visible[-limit:] if limit else []
+                    self.assertEqual(tape.inbox(who, limit=limit), expected)
+
     def test_no_multiline_or_control_payloads(self):
         for text in ("", " ", "line\nbreak", "\033[31m", "X" * 241, "x\x7f", "note \u202e"):
             with self.subTest(text=text), self.assertRaises(ValueError):
