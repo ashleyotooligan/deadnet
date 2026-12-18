@@ -81,8 +81,8 @@ def advance(tape, steps, seed=7, model=None):
         last = tape.events[-1] if n else None
         bridges = [a for a in members if last and a in tape.audience(last["room"])]
         who = rng.choice(bridges) if bridges and n % 5 == 0 else members[(n + seed) % 3]
-        memory = tape.inbox(who)
-        candidates = [e for e in memory[-12:] if e["agent"] != who]
+        memory = tape.inbox(who, limit=12)
+        candidates = [e for e in memory if e["agent"] != who]
         ref = candidates[-1] if candidates else None
         if n % 5 == 0 and bridges:
             ref = last
