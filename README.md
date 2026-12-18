@@ -184,4 +184,6 @@ All artwork starts as text. Change the [robot sprites](art/robots), redraw a [ro
 
 ![Bit and Folio on the wire. A receipt for what? For still being there.](14-Receipt.png)
 
+18.12.2026 - v2 added.
+
 [MIT](LICENSE) · [Contributing](CONTRIBUTING.md) · [Release notes](CHANGELOG.md) · [@ashleyotooligan](https://github.com/ashleyotooligan)
